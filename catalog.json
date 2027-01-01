@@ -570,13 +570,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/21/54339.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Life%20on%20Earth",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 90,
-    "source": "TVmaze rating 9.6 · Ended · GB · where-to-watch via JustWatch"
+    "source": "TVmaze rating 9.6 · Ended · GB · discovery only"
   },
   {
     "id": "tvmaze-169",
@@ -598,13 +598,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/501/1253519.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Breaking%20Bad",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 100,
-    "source": "TVmaze rating 9.2 · Ended · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 9.2 · Ended · US · discovery only"
   },
   {
     "id": "tvmaze-180",
@@ -626,13 +626,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/1/2600.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Firefly",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 99,
-    "source": "TVmaze rating 9 · Ended · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 9 · Ended · US · discovery only"
   },
   {
     "id": "tvmaze-465",
@@ -654,13 +654,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/80/201679.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Band%20of%20Brothers",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 99,
-    "source": "TVmaze rating 9 · Ended · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 9 · Ended · US · discovery only"
   },
   {
     "id": "tvmaze-2305",
@@ -682,13 +682,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/12/31766.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Holocaust",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 89,
-    "source": "TVmaze rating 9 · Ended · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 9 · Ended · US · discovery only"
   },
   {
     "id": "tvmaze-82",
@@ -710,13 +710,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/498/1245274.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Game%20of%20Thrones",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 100,
-    "source": "TVmaze rating 8.9 · Ended · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.9 · Ended · US · discovery only"
   },
   {
     "id": "tvmaze-179",
@@ -737,13 +737,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/504/1260189.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=The%20Wire",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 99,
-    "source": "TVmaze rating 8.9 · Ended · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.9 · Ended · US · discovery only"
   },
   {
     "id": "tvmaze-335",
@@ -765,13 +765,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/171/428042.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Sherlock",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 99,
-    "source": "TVmaze rating 8.9 · Ended · GB · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.9 · Ended · GB · discovery only"
   },
   {
     "id": "tvmaze-787",
@@ -794,13 +794,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/398/996733.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=The%20Twilight%20Zone",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 99,
-    "source": "TVmaze rating 8.9 · Ended · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.9 · Ended · US · discovery only"
   },
   {
     "id": "tvmaze-919",
@@ -825,13 +825,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/632/1582290.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Attack%20on%20Titan",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 99,
-    "source": "TVmaze rating 8.9 · Ended · JP · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.9 · Ended · JP · discovery only"
   },
   {
     "id": "tvmaze-3291",
@@ -853,13 +853,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/17/43921.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=The%20World%20at%20War",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 63,
-    "source": "TVmaze rating 8.9 · Ended · GB · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.9 · Ended · GB · discovery only"
   },
   {
     "id": "tvmaze-2",
@@ -881,13 +881,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/163/407679.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Person%20of%20Interest",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 99,
-    "source": "TVmaze rating 8.8 · Ended · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.8 · Ended · US · discovery only"
   },
   {
     "id": "tvmaze-40",
@@ -911,13 +911,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/499/1249019.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Death%20Note",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 99,
-    "source": "TVmaze rating 8.8 · Ended · JP · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.8 · Ended · JP · discovery only"
   },
   {
     "id": "tvmaze-204",
@@ -940,13 +940,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/1/3027.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Stargate%20SG%C2%B71",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 99,
-    "source": "TVmaze rating 8.8 · Ended · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.8 · Ended · US · discovery only"
   },
   {
     "id": "tvmaze-206",
@@ -968,13 +968,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/498/1245482.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Stargate%20Atlantis",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 99,
-    "source": "TVmaze rating 8.8 · Ended · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.8 · Ended · US · discovery only"
   },
   {
     "id": "tvmaze-396",
@@ -996,13 +996,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/2/6140.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Gravity%20Falls",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 98,
-    "source": "TVmaze rating 8.8 · Ended · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.8 · Ended · US · discovery only"
   },
   {
     "id": "tvmaze-491",
@@ -1025,13 +1025,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/496/1242352.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Star%20Trek%3A%20The%20Next%20Generation",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 99,
-    "source": "TVmaze rating 8.8 · Ended · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.8 · Ended · US · discovery only"
   },
   {
     "id": "tvmaze-527",
@@ -1053,13 +1053,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/4/11341.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=The%20Sopranos",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 99,
-    "source": "TVmaze rating 8.8 · Ended · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.8 · Ended · US · discovery only"
   },
   {
     "id": "tvmaze-555",
@@ -1081,13 +1081,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/79/199224.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Avatar%3A%20The%20Last%20Airbender",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 99,
-    "source": "TVmaze rating 8.8 · Ended · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.8 · Ended · US · discovery only"
   },
   {
     "id": "tvmaze-768",
@@ -1107,13 +1107,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/6/15320.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Planet%20Earth",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 92,
-    "source": "TVmaze rating 8.8 · Ended · GB · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.8 · Ended · GB · discovery only"
   },
   {
     "id": "tvmaze-106",
@@ -1135,13 +1135,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/0/808.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Justified",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 98,
-    "source": "TVmaze rating 8.7 · Ended · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.7 · Ended · US · discovery only"
   },
   {
     "id": "tvmaze-118",
@@ -1163,13 +1163,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/357/894990.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=House",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 99,
-    "source": "TVmaze rating 8.7 · Ended · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.7 · Ended · US · discovery only"
   },
   {
     "id": "tvmaze-166",
@@ -1191,13 +1191,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/0/2313.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Battlestar%20Galactica",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 99,
-    "source": "TVmaze rating 8.7 · Ended · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.7 · Ended · US · discovery only"
   },
   {
     "id": "tvmaze-216",
@@ -1220,13 +1220,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/626/1566363.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Rick%20and%20Morty",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": 100,
     "trendCheckedAt": "2027-01-01T07:03:22.177Z",
     "popularity": 100,
-    "source": "TVmaze rating 8.7 · Running · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.7 · Running · US · discovery only"
   },
   {
     "id": "tvmaze-251",
@@ -1248,13 +1248,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/1/4601.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Downton%20Abbey",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 98,
-    "source": "TVmaze rating 8.7 · Ended · GB · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.7 · Ended · GB · discovery only"
   },
   {
     "id": "tvmaze-539",
@@ -1274,13 +1274,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/4/11405.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=The%20IT%20Crowd",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 97,
-    "source": "TVmaze rating 8.7 · Ended · GB · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.7 · Ended · GB · discovery only"
   },
   {
     "id": "tvmaze-565",
@@ -1302,13 +1302,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/4/11724.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Deadwood",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 97,
-    "source": "TVmaze rating 8.7 · Ended · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.7 · Ended · US · discovery only"
   },
   {
     "id": "tvmaze-748",
@@ -1330,13 +1330,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/6/15172.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Oz",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 97,
-    "source": "TVmaze rating 8.7 · Ended · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.7 · Ended · US · discovery only"
   },
   {
     "id": "tvmaze-1505",
@@ -1363,13 +1363,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/504/1262497.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=One%20Piece",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": 99,
     "trendCheckedAt": "2027-01-01T07:03:22.177Z",
     "popularity": 99,
-    "source": "TVmaze rating 8.7 · Running · JP · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.7 · Running · JP · discovery only"
   },
   {
     "id": "tvmaze-1825",
@@ -1391,13 +1391,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/445/1114081.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=The%20Expanse",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 99,
-    "source": "TVmaze rating 8.7 · Ended · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.7 · Ended · discovery only"
   },
   {
     "id": "tvmaze-29",
@@ -1419,13 +1419,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/286/715906.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Vikings",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 100,
-    "source": "TVmaze rating 8.6 · Ended · CA · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.6 · Ended · CA · discovery only"
   },
   {
     "id": "tvmaze-32",
@@ -1447,13 +1447,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/487/1219631.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Fargo",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 100,
-    "source": "TVmaze rating 8.6 · To Be Determined · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.6 · To Be Determined · US · discovery only"
   },
   {
     "id": "tvmaze-61",
@@ -1475,13 +1475,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/484/1210257.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Orphan%20Black",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 99,
-    "source": "TVmaze rating 8.6 · Ended · CA · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.6 · Ended · CA · discovery only"
   },
   {
     "id": "tvmaze-158",
@@ -1503,13 +1503,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/0/2245.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Fringe",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 99,
-    "source": "TVmaze rating 8.6 · Ended · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.6 · Ended · US · discovery only"
   },
   {
     "id": "tvmaze-164",
@@ -1531,13 +1531,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/504/1260183.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Banshee",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 99,
-    "source": "TVmaze rating 8.6 · Ended · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.6 · Ended · US · discovery only"
   },
   {
     "id": "tvmaze-429",
@@ -1560,13 +1560,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/3/7531.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Farscape",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 97,
-    "source": "TVmaze rating 8.6 · Ended · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.6 · Ended · US · discovery only"
   },
   {
     "id": "tvmaze-430",
@@ -1589,13 +1589,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/501/1253511.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=The%20X-Files",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 99,
-    "source": "TVmaze rating 8.6 · Ended · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.6 · Ended · US · discovery only"
   },
   {
     "id": "tvmaze-523",
@@ -1616,13 +1616,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/4/11284.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=The%20West%20Wing",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 98,
-    "source": "TVmaze rating 8.6 · Ended · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.6 · Ended · US · discovery only"
   },
   {
     "id": "tvmaze-538",
@@ -1646,13 +1646,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/633/1584696.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Futurama",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": 100,
     "trendCheckedAt": "2027-01-01T07:03:22.177Z",
     "popularity": 100,
-    "source": "TVmaze rating 8.6 · Running · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.6 · Running · US · discovery only"
   },
   {
     "id": "tvmaze-554",
@@ -1673,13 +1673,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/4/11610.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Dark%20Angel",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 96,
-    "source": "TVmaze rating 8.6 · Ended · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.6 · Ended · US · discovery only"
   },
   {
     "id": "tvmaze-618",
@@ -1701,13 +1701,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/501/1253515.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Better%20Call%20Saul",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 99,
-    "source": "TVmaze rating 8.6 · Ended · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.6 · Ended · US · discovery only"
   },
   {
     "id": "tvmaze-663",
@@ -1728,13 +1728,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/55/138892.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=The%20Shield",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 98,
-    "source": "TVmaze rating 8.6 · Ended · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.6 · Ended · US · discovery only"
   },
   {
     "id": "tvmaze-1536",
@@ -1759,13 +1759,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/223/559165.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Hunter%20x%20Hunter",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 98,
-    "source": "TVmaze rating 8.6 · Ended · JP · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.6 · Ended · JP · discovery only"
   },
   {
     "id": "tvmaze-157",
@@ -1786,13 +1786,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/146/366911.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=The%20Americans",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 99,
-    "source": "TVmaze rating 8.5 · Ended · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.5 · Ended · US · discovery only"
   },
   {
     "id": "tvmaze-269",
@@ -1815,13 +1815,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/48/122213.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Peaky%20Blinders",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": 99,
     "trendCheckedAt": "2027-01-01T07:03:22.177Z",
     "popularity": 99,
-    "source": "TVmaze rating 8.5 · Running · GB · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.5 · Running · GB · discovery only"
   },
   {
     "id": "tvmaze-353",
@@ -1844,13 +1844,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/199/499692.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Line%20of%20Duty",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": 99,
     "trendCheckedAt": "2027-01-01T07:03:22.177Z",
     "popularity": 99,
-    "source": "TVmaze rating 8.5 · Running · GB · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.5 · Running · GB · discovery only"
   },
   {
     "id": "tvmaze-427",
@@ -1873,13 +1873,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/2/7490.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Buffy%20the%20Vampire%20Slayer",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 98,
-    "source": "TVmaze rating 8.5 · Ended · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.5 · Ended · US · discovery only"
   },
   {
     "id": "tvmaze-431",
@@ -1901,13 +1901,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/41/104565.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Friends",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 100,
-    "source": "TVmaze rating 8.5 · Ended · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.5 · Ended · US · discovery only"
   },
   {
     "id": "tvmaze-473",
@@ -1929,13 +1929,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/9/24539.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Veronica%20Mars",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 98,
-    "source": "TVmaze rating 8.5 · Ended · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.5 · Ended · US · discovery only"
   },
   {
     "id": "tvmaze-526",
@@ -1955,13 +1955,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/481/1204342.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=The%20Office",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 99,
-    "source": "TVmaze rating 8.5 · Ended · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.5 · Ended · US · discovery only"
   },
   {
     "id": "tvmaze-542",
@@ -1983,13 +1983,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/183/459344.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Eureka",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 99,
-    "source": "TVmaze rating 8.5 · Ended · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.5 · Ended · US · discovery only"
   },
   {
     "id": "tvmaze-577",
@@ -2010,13 +2010,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/4/11842.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Fawlty%20Towers",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 96,
-    "source": "TVmaze rating 8.5 · Ended · GB · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.5 · Ended · GB · discovery only"
   },
   {
     "id": "tvmaze-665",
@@ -2039,13 +2039,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/5/14728.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=M*A*S*H",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 97,
-    "source": "TVmaze rating 8.5 · Ended · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.5 · Ended · US · discovery only"
   },
   {
     "id": "tvmaze-716",
@@ -2067,13 +2067,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/354/886339.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Spartacus",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 98,
-    "source": "TVmaze rating 8.5 · Ended · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.5 · Ended · US · discovery only"
   },
   {
     "id": "tvmaze-757",
@@ -2096,13 +2096,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/80/202273.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Batman%3A%20The%20Animated%20Series",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 97,
-    "source": "TVmaze rating 8.5 · Ended · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.5 · Ended · US · discovery only"
   },
   {
     "id": "tvmaze-1128",
@@ -2125,13 +2125,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/402/1006408.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Cosmos",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 91,
-    "source": "TVmaze rating 8.5 · Ended · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.5 · Ended · US · discovery only"
   },
   {
     "id": "tvmaze-1216",
@@ -2153,13 +2153,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/486/1215644.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Bosch",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 99,
-    "source": "TVmaze rating 8.5 · Ended · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.5 · Ended · discovery only"
   },
   {
     "id": "tvmaze-1268",
@@ -2181,13 +2181,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/449/1123748.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Endeavour",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 97,
-    "source": "TVmaze rating 8.5 · Ended · GB · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.5 · Ended · GB · discovery only"
   },
   {
     "id": "tvmaze-2094",
@@ -2208,13 +2208,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/11/29077.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Only%20Fools%20and%20Horses....",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 96,
-    "source": "TVmaze rating 8.5 · Ended · GB · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.5 · Ended · GB · discovery only"
   },
   {
     "id": "tvmaze-2481",
@@ -2232,13 +2232,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/450/1127097.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=How%20the%20Universe%20Works",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 87,
-    "source": "TVmaze rating 8.5 · To Be Determined · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.5 · To Be Determined · US · discovery only"
   },
   {
     "id": "tvmaze-5",
@@ -2261,13 +2261,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/490/1226764.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=True%20Detective",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": 100,
     "trendCheckedAt": "2027-01-01T07:03:22.177Z",
     "popularity": 100,
-    "source": "TVmaze rating 8.1 · Running · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.1 · Running · US · discovery only"
   },
   {
     "id": "tvmaze-56",
@@ -2289,13 +2289,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/644/1611897.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Chicago%20P.D.",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": 100,
     "trendCheckedAt": "2027-01-01T07:03:22.177Z",
     "popularity": 100,
-    "source": "TVmaze rating 8 · Running · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8 · Running · US · discovery only"
   },
   {
     "id": "tvmaze-59",
@@ -2317,13 +2317,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/644/1611896.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Chicago%20Fire",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": 100,
     "trendCheckedAt": "2027-01-01T07:03:22.177Z",
     "popularity": 100,
-    "source": "TVmaze rating 7.9 · Running · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.9 · Running · US · discovery only"
   },
   {
     "id": "tvmaze-60",
@@ -2346,13 +2346,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/644/1611234.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=NCIS",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": 100,
     "trendCheckedAt": "2027-01-01T07:03:22.177Z",
     "popularity": 100,
-    "source": "TVmaze rating 7.9 · Running · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.9 · Running · US · discovery only"
   },
   {
     "id": "tvmaze-67",
@@ -2375,13 +2375,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/644/1611931.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Grey's%20Anatomy",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": 100,
     "trendCheckedAt": "2027-01-01T07:03:22.177Z",
     "popularity": 100,
-    "source": "TVmaze rating 7.6 · Running · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.6 · Running · US · discovery only"
   },
   {
     "id": "tvmaze-81",
@@ -2404,13 +2404,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/626/1567475.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Criminal%20Minds",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": 100,
     "trendCheckedAt": "2027-01-01T07:03:22.177Z",
     "popularity": 100,
-    "source": "TVmaze rating 8.1 · Running · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.1 · Running · discovery only"
   },
   {
     "id": "tvmaze-83",
@@ -2433,20 +2433,20 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/637/1594614.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=The%20Simpsons",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": 100,
     "trendCheckedAt": "2027-01-01T07:03:22.177Z",
     "popularity": 100,
-    "source": "TVmaze rating 8.1 · Running · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.1 · Running · US · discovery only"
   },
   {
     "id": "tvmaze-84",
     "title": "Family Guy",
     "type": "series",
     "year": 1999,
-    "rating": 7.5,
+    "rating": null,
     "duration": 30,
     "genres": [
       "Classics",
@@ -2462,13 +2462,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/659/1649480.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Family%20Guy",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": 100,
     "trendCheckedAt": "2027-01-01T07:03:22.177Z",
     "popularity": 100,
-    "source": "TVmaze rating 7.5 · Running · US · where-to-watch via JustWatch"
+    "source": "TVmaze · unrated · Running · US · discovery only"
   },
   {
     "id": "tvmaze-103",
@@ -2492,13 +2492,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/644/1611226.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Law%20%26%20Order%3A%20Special%20Victims%20Unit",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": 100,
     "trendCheckedAt": "2027-01-01T07:03:22.177Z",
     "popularity": 100,
-    "source": "TVmaze rating 7.9 · Running · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.9 · Running · US · discovery only"
   },
   {
     "id": "tvmaze-107",
@@ -2520,13 +2520,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/659/1649252.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Bob's%20Burgers",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": 100,
     "trendCheckedAt": "2027-01-01T07:03:22.177Z",
     "popularity": 100,
-    "source": "TVmaze rating 7.9 · Running · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.9 · Running · US · discovery only"
   },
   {
     "id": "tvmaze-112",
@@ -2548,20 +2548,20 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/0/935.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=South%20Park",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": 100,
     "trendCheckedAt": "2027-01-01T07:03:22.177Z",
     "popularity": 100,
-    "source": "TVmaze rating 8.3 · Running · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.3 · Running · US · discovery only"
   },
   {
     "id": "tvmaze-215",
     "title": "American Dad!",
     "type": "series",
     "year": 2005,
-    "rating": 7.5,
+    "rating": null,
     "duration": 30,
     "genres": [
       "Ongoing",
@@ -2576,13 +2576,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/659/1649251.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=American%20Dad!",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": 100,
     "trendCheckedAt": "2027-01-01T07:03:22.177Z",
     "popularity": 100,
-    "source": "TVmaze rating 7.5 · Running · US · where-to-watch via JustWatch"
+    "source": "TVmaze · unrated · Running · US · discovery only"
   },
   {
     "id": "tvmaze-305",
@@ -2605,13 +2605,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/564/1411764.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Black%20Mirror",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": 100,
     "trendCheckedAt": "2027-01-01T07:03:22.177Z",
     "popularity": 100,
-    "source": "TVmaze rating 8.4 · Running · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.4 · Running · discovery only"
   },
   {
     "id": "tvmaze-1437",
@@ -2634,13 +2634,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/611/1528316.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Death%20in%20Paradise",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": 100,
     "trendCheckedAt": "2027-01-01T07:03:22.177Z",
     "popularity": 100,
-    "source": "TVmaze rating 7.9 · Running · GB · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.9 · Running · GB · discovery only"
   },
   {
     "id": "tvmaze-2246",
@@ -2662,13 +2662,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/644/1611894.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Chicago%20Med",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": 100,
     "trendCheckedAt": "2027-01-01T07:03:22.177Z",
     "popularity": 100,
-    "source": "TVmaze rating 7.8 · Running · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.8 · Running · US · discovery only"
   },
   {
     "id": "tvmaze-2285",
@@ -2691,13 +2691,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/606/1515144.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=The%20Night%20Manager",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": 100,
     "trendCheckedAt": "2027-01-01T07:03:22.177Z",
     "popularity": 100,
-    "source": "TVmaze rating 8 · Running · GB · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8 · Running · GB · discovery only"
   },
   {
     "id": "tvmaze-3371",
@@ -2719,13 +2719,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/555/1388259.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Unforgotten",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": 100,
     "trendCheckedAt": "2027-01-01T07:03:22.177Z",
     "popularity": 100,
-    "source": "TVmaze rating 8 · Running · GB · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8 · Running · GB · discovery only"
   },
   {
     "id": "tvmaze-3593",
@@ -2748,13 +2748,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/137/343264.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Taboo",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": 100,
     "trendCheckedAt": "2027-01-01T07:03:22.177Z",
     "popularity": 100,
-    "source": "TVmaze rating 8.3 · Running · GB · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.3 · Running · GB · discovery only"
   },
   {
     "id": "tvmaze-263",
@@ -2775,13 +2775,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/615/1537812.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Last%20Week%20Tonight%20with%20John%20Oliver",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": 99,
     "trendCheckedAt": "2027-01-01T07:03:22.177Z",
     "popularity": 99,
-    "source": "TVmaze rating 7.8 · Running · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.8 · Running · US · discovery only"
   },
   {
     "id": "tvmaze-328",
@@ -2805,13 +2805,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/603/1508988.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Midsomer%20Murders",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": 99,
     "trendCheckedAt": "2027-01-01T07:03:22.177Z",
     "popularity": 99,
-    "source": "TVmaze rating 7.9 · Running · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.9 · Running · discovery only"
   },
   {
     "id": "tvmaze-394",
@@ -2834,13 +2834,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/608/1520011.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Call%20the%20Midwife",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": 99,
     "trendCheckedAt": "2027-01-01T07:03:22.177Z",
     "popularity": 99,
-    "source": "TVmaze rating 8.1 · Running · GB · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.1 · Running · GB · discovery only"
   },
   {
     "id": "tvmaze-593",
@@ -2863,13 +2863,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/644/1610487.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Murdoch%20Mysteries",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": 99,
     "trendCheckedAt": "2027-01-01T07:03:22.177Z",
     "popularity": 99,
-    "source": "TVmaze rating 8.1 · Running · CA · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.1 · Running · CA · discovery only"
   },
   {
     "id": "tvmaze-612",
@@ -2892,13 +2892,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/544/1361732.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Expedition%20Unknown",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": 99,
     "trendCheckedAt": "2027-01-01T07:03:22.177Z",
     "popularity": 99,
-    "source": "TVmaze rating 7.6 · Running · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.6 · Running · US · discovery only"
   },
   {
     "id": "tvmaze-670",
@@ -2921,13 +2921,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/179/448007.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Luther",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": 99,
     "trendCheckedAt": "2027-01-01T07:03:22.177Z",
     "popularity": 99,
-    "source": "TVmaze rating 8.4 · Running · GB · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.4 · Running · GB · discovery only"
   },
   {
     "id": "tvmaze-702",
@@ -2950,13 +2950,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/644/1610104.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Gold%20Rush",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": 99,
     "trendCheckedAt": "2027-01-01T07:03:22.177Z",
     "popularity": 99,
-    "source": "TVmaze rating 8.1 · Running · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.1 · Running · US · discovery only"
   },
   {
     "id": "tvmaze-703",
@@ -2977,13 +2977,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/651/1627713.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=QI",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": 99,
     "trendCheckedAt": "2027-01-01T07:03:22.177Z",
     "popularity": 99,
-    "source": "TVmaze rating 8.1 · Running · GB · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.1 · Running · GB · discovery only"
   },
   {
     "id": "tvmaze-751",
@@ -3004,13 +3004,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/591/1479677.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=The%20Graham%20Norton%20Show",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": 99,
     "trendCheckedAt": "2027-01-01T07:03:22.177Z",
     "popularity": 99,
-    "source": "TVmaze rating 8.1 · Running · GB · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.1 · Running · GB · discovery only"
   },
   {
     "id": "tvmaze-884",
@@ -3031,13 +3031,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/608/1522321.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=8%20Out%20of%2010%20Cats%20Does%20Countdown",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": 99,
     "trendCheckedAt": "2027-01-01T07:03:22.177Z",
     "popularity": 99,
-    "source": "TVmaze rating 7.9 · Running · GB · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.9 · Running · GB · discovery only"
   },
   {
     "id": "tvmaze-938",
@@ -3060,13 +3060,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/614/1535083.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Silent%20Witness",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": 99,
     "trendCheckedAt": "2027-01-01T07:03:22.177Z",
     "popularity": 99,
-    "source": "TVmaze rating 7.6 · Running · GB · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.6 · Running · GB · discovery only"
   },
   {
     "id": "tvmaze-1852",
@@ -3089,13 +3089,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/651/1627908.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Shetland",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": 99,
     "trendCheckedAt": "2027-01-01T07:03:22.177Z",
     "popularity": 99,
-    "source": "TVmaze rating 7.9 · Running · GB · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.9 · Running · GB · discovery only"
   },
   {
     "id": "tvmaze-2091",
@@ -3117,13 +3117,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/549/1373564.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=When%20Calls%20the%20Heart",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": 99,
     "trendCheckedAt": "2027-01-01T07:03:22.177Z",
     "popularity": 99,
-    "source": "TVmaze rating 7.9 · Running · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.9 · Running · US · discovery only"
   },
   {
     "id": "tvmaze-2950",
@@ -3144,13 +3144,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/642/1606557.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=The%20Great%20British%20Bake%20Off",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": 99,
     "trendCheckedAt": "2027-01-01T07:03:22.177Z",
     "popularity": 99,
-    "source": "TVmaze rating 8 · Running · GB · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8 · Running · GB · discovery only"
   },
   {
     "id": "tvmaze-2955",
@@ -3171,13 +3171,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/639/1599040.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Taskmaster",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": 99,
     "trendCheckedAt": "2027-01-01T07:03:22.177Z",
     "popularity": 99,
-    "source": "TVmaze rating 8 · Running · GB · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8 · Running · GB · discovery only"
   },
   {
     "id": "tvmaze-2957",
@@ -3198,13 +3198,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/606/1516024.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Would%20I%20Lie%20to%20You%3F",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": 99,
     "trendCheckedAt": "2027-01-01T07:03:22.177Z",
     "popularity": 99,
-    "source": "TVmaze rating 7.7 · Running · GB · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.7 · Running · GB · discovery only"
   },
   {
     "id": "tvmaze-3080",
@@ -3227,13 +3227,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/196/490640.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Big%20Little%20Lies",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": 99,
     "trendCheckedAt": "2027-01-01T07:03:22.177Z",
     "popularity": 99,
-    "source": "TVmaze rating 7.8 · Running · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.8 · Running · US · discovery only"
   },
   {
     "id": "tvmaze-1121",
@@ -3259,13 +3259,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/178/446548.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Cowboy%20Bebop",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 97,
-    "source": "TVmaze rating 8.3 · Ended · JP · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.3 · Ended · JP · discovery only"
   },
   {
     "id": "tvmaze-2051",
@@ -3290,13 +3290,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/373/933178.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Steins%3BGate",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 82,
-    "source": "TVmaze rating 8.3 · Ended · JP · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.3 · Ended · JP · discovery only"
   },
   {
     "id": "tvmaze-488",
@@ -3321,13 +3321,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/3/9413.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Naruto%3A%20Shipp%C5%ABden",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 98,
-    "source": "TVmaze rating 8.2 · Ended · JP · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.2 · Ended · JP · discovery only"
   },
   {
     "id": "tvmaze-27",
@@ -3352,13 +3352,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/396/991619.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Berserk",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 93,
-    "source": "TVmaze rating 8.1 · Ended · JP · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.1 · Ended · JP · discovery only"
   },
   {
     "id": "tvmaze-1935",
@@ -3383,13 +3383,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/11/27810.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Ghost%20in%20the%20Shell%3A%20Stand%20Alone%20Complex",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 94,
-    "source": "TVmaze rating 8 · Ended · JP · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8 · Ended · JP · discovery only"
   },
   {
     "id": "tvmaze-1964",
@@ -3413,13 +3413,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/11/27917.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Kiseijuu%3A%20Sei%20no%20Kakuritsu",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 96,
-    "source": "TVmaze rating 8 · Ended · JP · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8 · Ended · JP · discovery only"
   },
   {
     "id": "tvmaze-2103",
@@ -3445,13 +3445,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/11/29190.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Dragon%20Ball%20Z",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 97,
-    "source": "TVmaze rating 8 · Ended · JP · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8 · Ended · JP · discovery only"
   },
   {
     "id": "tvmaze-2826",
@@ -3476,13 +3476,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/529/1323603.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Secret%20Love",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 84,
-    "source": "TVmaze rating 8 · Ended · KR · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8 · Ended · KR · discovery only"
   },
   {
     "id": "tvmaze-3199",
@@ -3507,13 +3507,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/532/1330923.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Kill%20Me%2C%20Heal%20Me",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 94,
-    "source": "TVmaze rating 8 · Ended · KR · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8 · Ended · KR · discovery only"
   },
   {
     "id": "tvmaze-3350",
@@ -3538,13 +3538,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/17/44260.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Healer",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 93,
-    "source": "TVmaze rating 8 · Ended · KR · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8 · Ended · KR · discovery only"
   },
   {
     "id": "tvmaze-3707",
@@ -3569,13 +3569,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/18/47495.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=City%20Hunter",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 87,
-    "source": "TVmaze rating 8 · Ended · KR · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8 · Ended · KR · discovery only"
   },
   {
     "id": "tvmaze-4201",
@@ -3600,13 +3600,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/598/1496471.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=One-Punch%20Man",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": 99,
     "trendCheckedAt": "2027-01-01T07:03:22.177Z",
     "popularity": 99,
-    "source": "TVmaze rating 8 · Running · JP · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8 · Running · JP · discovery only"
   },
   {
     "id": "tvmaze-5366",
@@ -3631,13 +3631,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/289/724827.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Mobile%20Suit%20Gundam%2000",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 69,
-    "source": "TVmaze rating 8 · Ended · JP · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8 · Ended · JP · discovery only"
   },
   {
     "id": "tvmaze-5421",
@@ -3662,13 +3662,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/510/1275622.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Tengen%20Toppa%20Gurren-Lagann",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 94,
-    "source": "TVmaze rating 8 · Ended · JP · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8 · Ended · JP · discovery only"
   },
   {
     "id": "tvmaze-1905",
@@ -3692,13 +3692,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/459/1148800.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Bleach",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 98,
-    "source": "TVmaze rating 7.9 · Ended · JP · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.9 · Ended · JP · discovery only"
   },
   {
     "id": "tvmaze-1925",
@@ -3724,13 +3724,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/11/27792.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Neon%20Genesis%20Evangelion",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 97,
-    "source": "TVmaze rating 7.9 · Ended · JP · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.9 · Ended · JP · discovery only"
   },
   {
     "id": "tvmaze-2482",
@@ -3755,13 +3755,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/616/1540999.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Paranoia%20Agent",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 80,
-    "source": "TVmaze rating 7.9 · Ended · JP · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.9 · Ended · JP · discovery only"
   },
   {
     "id": "tvmaze-3446",
@@ -3786,13 +3786,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/18/45357.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Pinocchio",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 80,
-    "source": "TVmaze rating 7.9 · Ended · KR · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.9 · Ended · KR · discovery only"
   },
   {
     "id": "tvmaze-3638",
@@ -3817,13 +3817,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/18/47237.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Kang%20Chi%2C%20the%20Beginning",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 85,
-    "source": "TVmaze rating 7.9 · Ended · KR · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.9 · Ended · KR · discovery only"
   },
   {
     "id": "tvmaze-4150",
@@ -3847,13 +3847,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/20/50206.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Gintama",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 95,
-    "source": "TVmaze rating 7.9 · Ended · JP · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.9 · Ended · JP · discovery only"
   },
   {
     "id": "tvmaze-4254",
@@ -3879,13 +3879,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/20/50928.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Slam%20Dunk",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 90,
-    "source": "TVmaze rating 7.9 · Ended · JP · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.9 · Ended · JP · discovery only"
   },
   {
     "id": "tvmaze-4679",
@@ -3910,13 +3910,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/124/312498.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=God's%20Gift%3A%2014%20Days",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 82,
-    "source": "TVmaze rating 7.9 · Ended · KR · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.9 · Ended · KR · discovery only"
   },
   {
     "id": "tvmaze-5242",
@@ -3941,13 +3941,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/21/54937.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Mobile%20Suit%20Gundam",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 89,
-    "source": "TVmaze rating 7.9 · Ended · JP · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.9 · Ended · JP · discovery only"
   },
   {
     "id": "tvmaze-2071",
@@ -3972,13 +3972,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/485/1214095.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Fullmetal%20Alchemist%3A%20Brotherhood",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 97,
-    "source": "TVmaze rating 7.8 · Ended · JP · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.8 · Ended · JP · discovery only"
   },
   {
     "id": "tvmaze-2368",
@@ -4003,13 +4003,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/498/1247253.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Dragon%20Ball%20Super",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 97,
-    "source": "TVmaze rating 7.8 · Ended · JP · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.8 · Ended · JP · discovery only"
   },
   {
     "id": "tvmaze-2823",
@@ -4034,13 +4034,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/15/38392.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Road%20No.1",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 81,
-    "source": "TVmaze rating 7.8 · Ended · KR · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.8 · Ended · KR · discovery only"
   },
   {
     "id": "tvmaze-2834",
@@ -4065,13 +4065,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/506/1267450.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=You're%20Beautiful",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 83,
-    "source": "TVmaze rating 7.8 · Ended · KR · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.8 · Ended · KR · discovery only"
   },
   {
     "id": "tvmaze-3000",
@@ -4096,13 +4096,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/523/1308451.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=The%20Master's%20Sun",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 89,
-    "source": "TVmaze rating 7.8 · Ended · KR · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.8 · Ended · KR · discovery only"
   },
   {
     "id": "tvmaze-3479",
@@ -4126,13 +4126,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/18/46329.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Running%20Man",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": 95,
     "trendCheckedAt": "2027-01-01T07:03:22.177Z",
     "popularity": 95,
-    "source": "TVmaze rating 7.8 · Running · KR · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.8 · Running · KR · discovery only"
   },
   {
     "id": "tvmaze-3704",
@@ -4157,13 +4157,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/18/47470.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=My%20Love%20from%20the%20Star",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 94,
-    "source": "TVmaze rating 7.8 · Ended · KR · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.8 · Ended · KR · discovery only"
   },
   {
     "id": "tvmaze-3733",
@@ -4188,13 +4188,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/19/47635.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Secret%20Garden",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 89,
-    "source": "TVmaze rating 7.8 · Ended · KR · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.8 · Ended · KR · discovery only"
   },
   {
     "id": "tvmaze-3867",
@@ -4218,13 +4218,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/19/48632.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=My%20Love%20Eun%20Dong",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 81,
-    "source": "TVmaze rating 7.8 · Ended · KR · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.8 · Ended · KR · discovery only"
   },
   {
     "id": "tvmaze-4182",
@@ -4249,13 +4249,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/543/1359039.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Coffee%20Prince",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 91,
-    "source": "TVmaze rating 7.8 · Ended · KR · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.8 · Ended · KR · discovery only"
   },
   {
     "id": "tvmaze-4649",
@@ -4280,13 +4280,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/21/52625.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=49%20Days",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 76,
-    "source": "TVmaze rating 7.8 · Ended · KR · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.8 · Ended · KR · discovery only"
   },
   {
     "id": "tvmaze-4654",
@@ -4311,13 +4311,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/21/52644.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=White%20Christmas",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 91,
-    "source": "TVmaze rating 7.8 · Ended · KR · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.8 · Ended · KR · discovery only"
   },
   {
     "id": "tvmaze-495",
@@ -4342,13 +4342,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/3/9744.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Naruto",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 99,
-    "source": "TVmaze rating 7.7 · Ended · JP · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.7 · Ended · JP · discovery only"
   },
   {
     "id": "tvmaze-2441",
@@ -4372,13 +4372,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/13/32786.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Love%20Sick%3A%20The%20Series",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 77,
-    "source": "TVmaze rating 7.4 · Ended · TH · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.4 · Ended · TH · discovery only"
   },
   {
     "id": "tvmaze-3730",
@@ -4403,13 +4403,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/65/163923.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=A%20Gentleman's%20Dignity",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 84,
-    "source": "TVmaze rating 7.7 · Ended · KR · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.7 · Ended · KR · discovery only"
   },
   {
     "id": "tvmaze-2553",
@@ -4433,13 +4433,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/82/206910.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=The%20Lover",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 82,
-    "source": "TVmaze rating 7.6 · Ended · KR · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.6 · Ended · KR · discovery only"
   },
   {
     "id": "tvmaze-2825",
@@ -4464,13 +4464,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/15/38403.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Heartless%20City",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 87,
-    "source": "TVmaze rating 7.6 · Ended · KR · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.6 · Ended · KR · discovery only"
   },
   {
     "id": "tvmaze-2852",
@@ -4495,13 +4495,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/15/38709.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Bridal%20Mask",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 87,
-    "source": "TVmaze rating 7.6 · Ended · KR · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.6 · Ended · KR · discovery only"
   },
   {
     "id": "tvmaze-3870",
@@ -4526,20 +4526,20 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/19/48646.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Falling%20for%20Innocence",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 58,
-    "source": "TVmaze rating 7.6 · Ended · KR · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.6 · Ended · KR · discovery only"
   },
   {
     "id": "tvmaze-2768",
     "title": "That Winter, the Wind Blows",
     "type": "series",
     "year": 2013,
-    "rating": 7.5,
+    "rating": null,
     "duration": 65,
     "genres": [
       "Asia",
@@ -4556,20 +4556,20 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/532/1331191.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=That%20Winter%2C%20the%20Wind%20Blows",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 60,
-    "source": "TVmaze rating 7.5 · Ended · KR · where-to-watch via JustWatch"
+    "source": "TVmaze · unrated · Ended · KR · discovery only"
   },
   {
     "id": "tvmaze-3434",
     "title": "Missing Noir M",
     "type": "series",
     "year": 2015,
-    "rating": 7.5,
+    "rating": null,
     "duration": 75,
     "genres": [
       "Asia",
@@ -4587,20 +4587,20 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/18/45225.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Missing%20Noir%20M",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 86,
-    "source": "TVmaze rating 7.5 · Ended · KR · where-to-watch via JustWatch"
+    "source": "TVmaze · unrated · Ended · KR · discovery only"
   },
   {
     "id": "tvmaze-3536",
     "title": "Roommate",
     "type": "series",
     "year": 2014,
-    "rating": 7.5,
+    "rating": null,
     "duration": 90,
     "genres": [
       "Asia",
@@ -4615,20 +4615,20 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/18/46646.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Roommate",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 88,
-    "source": "TVmaze rating 7.5 · Ended · KR · where-to-watch via JustWatch"
+    "source": "TVmaze · unrated · Ended · KR · discovery only"
   },
   {
     "id": "tvmaze-4742",
     "title": "Ghost",
     "type": "series",
     "year": 2012,
-    "rating": 7.5,
+    "rating": null,
     "duration": 65,
     "genres": [
       "Asia",
@@ -4646,20 +4646,20 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/21/53052.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Ghost",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 78,
-    "source": "TVmaze rating 7.5 · Ended · KR · where-to-watch via JustWatch"
+    "source": "TVmaze · unrated · Ended · KR · discovery only"
   },
   {
     "id": "tvmaze-5872",
     "title": "Noble, My Love",
     "type": "series",
     "year": 2015,
-    "rating": 7.5,
+    "rating": null,
     "duration": 15,
     "genres": [
       "Asia",
@@ -4676,13 +4676,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/559/1399232.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Noble%2C%20My%20Love",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 68,
-    "source": "TVmaze rating 7.5 · Ended · KR · where-to-watch via JustWatch"
+    "source": "TVmaze · unrated · Ended · KR · discovery only"
   },
   {
     "id": "tvmaze-3170",
@@ -4707,13 +4707,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/144/361653.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=I%20Remember%20You",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 95,
-    "source": "TVmaze rating 7.4 · Ended · KR · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.4 · Ended · KR · discovery only"
   },
   {
     "id": "tvmaze-3462",
@@ -4738,13 +4738,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/18/45456.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Punch",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 79,
-    "source": "TVmaze rating 7.4 · Ended · KR · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.4 · Ended · KR · discovery only"
   },
   {
     "id": "tvmaze-3705",
@@ -4768,13 +4768,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/443/1109065.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Angel%20Eyes",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 85,
-    "source": "TVmaze rating 7.4 · Ended · KR · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.4 · Ended · KR · discovery only"
   },
   {
     "id": "tvmaze-4952",
@@ -4799,13 +4799,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/459/1149894.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Personal%20Taste",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 77,
-    "source": "TVmaze rating 7.4 · Ended · KR · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.4 · Ended · KR · discovery only"
   },
   {
     "id": "tvmaze-1910",
@@ -4828,13 +4828,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/11/27700.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Bron%20%2F%20Broen",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 99,
-    "source": "TVmaze rating 8.3 · Ended · SE · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.3 · Ended · SE · discovery only"
   },
   {
     "id": "tvmaze-1031",
@@ -4857,13 +4857,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/6/16703.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=El%20Internado",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 94,
-    "source": "TVmaze rating 8 · Ended · ES · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8 · Ended · ES · discovery only"
   },
   {
     "id": "tvmaze-1224",
@@ -4886,13 +4886,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/7/17646.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Unsere%20M%C3%BCtter%2C%20unsere%20V%C3%A4ter",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 95,
-    "source": "TVmaze rating 8 · Ended · DE · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8 · Ended · DE · discovery only"
   },
   {
     "id": "tvmaze-1228",
@@ -4914,13 +4914,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/186/465916.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Penoza",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 88,
-    "source": "TVmaze rating 8 · Ended · NL · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8 · Ended · NL · discovery only"
   },
   {
     "id": "tvmaze-2028",
@@ -4943,13 +4943,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/271/678699.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Deutschland",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 97,
-    "source": "TVmaze rating 8 · Ended · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8 · Ended · discovery only"
   },
   {
     "id": "tvmaze-2228",
@@ -4972,13 +4972,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/290/726024.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Gomorra%3A%20La%20Serie",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 95,
-    "source": "TVmaze rating 8 · Ended · IT · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8 · Ended · IT · discovery only"
   },
   {
     "id": "tvmaze-3519",
@@ -5001,13 +5001,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/536/1342090.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Alt%20for%20Norge",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 77,
-    "source": "TVmaze rating 8 · Ended · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8 · Ended · discovery only"
   },
   {
     "id": "tvmaze-3623",
@@ -5029,13 +5029,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/18/47013.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Wallander",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 91,
-    "source": "TVmaze rating 8 · Ended · SE · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8 · Ended · SE · discovery only"
   },
   {
     "id": "tvmaze-4055",
@@ -5057,13 +5057,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/616/1540337.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=%D0%A7%D1%82%D0%BE%3F%20%D0%93%D0%B4%D0%B5%3F%20%D0%9A%D0%BE%D0%B3%D0%B4%D0%B0%3F",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": 46,
     "trendCheckedAt": "2027-01-01T07:03:22.177Z",
     "popularity": 46,
-    "source": "TVmaze rating 8 · Running · RU · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8 · Running · RU · discovery only"
   },
   {
     "id": "tvmaze-5030",
@@ -5083,13 +5083,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/21/54263.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=%D0%A0%D0%BE%D0%BC%D0%B0%D0%BD%D0%BE%D0%B2%D1%8B",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 73,
-    "source": "TVmaze rating 8 · Ended · RU · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8 · Ended · RU · discovery only"
   },
   {
     "id": "tvmaze-5176",
@@ -5112,13 +5112,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/21/54640.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=%D0%9F%D0%BE%D0%BA%D0%B0%20%D1%86%D0%B2%D0%B5%D1%82%D1%91%D1%82%20%D0%BF%D0%B0%D0%BF%D0%BE%D1%80%D0%BE%D1%82%D0%BD%D0%B8%D0%BA",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 38,
-    "source": "TVmaze rating 8 · Ended · RU · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8 · Ended · RU · discovery only"
   },
   {
     "id": "tvmaze-1271",
@@ -5141,13 +5141,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/7/18353.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Forbrydelsen",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 93,
-    "source": "TVmaze rating 7.9 · Ended · DK · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.9 · Ended · DK · discovery only"
   },
   {
     "id": "tvmaze-3365",
@@ -5170,13 +5170,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/177/444610.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Eigen%20Kweek",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 84,
-    "source": "TVmaze rating 7.9 · Ended · BE · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.9 · Ended · BE · discovery only"
   },
   {
     "id": "tvmaze-5042",
@@ -5200,13 +5200,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/21/54288.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=%D0%9C%D0%B5%D1%81%D1%82%D0%BE%20%D0%B2%D1%81%D1%82%D1%80%D0%B5%D1%87%D0%B8%20%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B8%D1%82%D1%8C%20%D0%BD%D0%B5%D0%BB%D1%8C%D0%B7%D1%8F",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 82,
-    "source": "TVmaze rating 7.9 · Ended · RU · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.9 · Ended · RU · discovery only"
   },
   {
     "id": "tvmaze-4533",
@@ -5228,13 +5228,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/629/1573702.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Looney%20Tunes",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 96,
-    "source": "TVmaze rating 8.5 · Ended · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.5 · Ended · US · discovery only"
   },
   {
     "id": "tvmaze-475",
@@ -5257,13 +5257,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/80/200201.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Babylon%205",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 98,
-    "source": "TVmaze rating 8.4 · Ended · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.4 · Ended · US · discovery only"
   },
   {
     "id": "tvmaze-490",
@@ -5286,13 +5286,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/496/1242166.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Star%20Trek",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 99,
-    "source": "TVmaze rating 8.4 · Ended · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.4 · Ended · US · discovery only"
   },
   {
     "id": "tvmaze-493",
@@ -5315,13 +5315,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/382/955996.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Star%20Trek%3A%20Deep%20Space%20Nine",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 99,
-    "source": "TVmaze rating 8.4 · Ended · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.4 · Ended · US · discovery only"
   },
   {
     "id": "tvmaze-766",
@@ -5344,13 +5344,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/488/1221842.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Doctor%20Who",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 99,
-    "source": "TVmaze rating 8.4 · Ended · GB · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.4 · Ended · GB · discovery only"
   },
   {
     "id": "tvmaze-1072",
@@ -5372,13 +5372,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/6/17102.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Blackadder",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 97,
-    "source": "TVmaze rating 8.4 · Ended · GB · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.4 · Ended · GB · discovery only"
   },
   {
     "id": "tvmaze-2193",
@@ -5399,13 +5399,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/533/1333939.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Jeopardy!",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": 98,
     "trendCheckedAt": "2027-01-01T07:03:22.177Z",
     "popularity": 98,
-    "source": "TVmaze rating 8.4 · Running · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.4 · Running · US · discovery only"
   },
   {
     "id": "tvmaze-3321",
@@ -5428,13 +5428,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/513/1284742.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=NOVA",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": 99,
     "trendCheckedAt": "2027-01-01T07:03:22.177Z",
     "popularity": 99,
-    "source": "TVmaze rating 8.4 · Running · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.4 · Running · US · discovery only"
   },
   {
     "id": "tvmaze-492",
@@ -5457,13 +5457,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/362/907309.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Star%20Trek%3A%20Voyager",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 99,
-    "source": "TVmaze rating 8.3 · Ended · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.3 · Ended · US · discovery only"
   },
   {
     "id": "tvmaze-530",
@@ -5484,13 +5484,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/83/207960.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Seinfeld",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 99,
-    "source": "TVmaze rating 8.3 · Ended · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.3 · Ended · US · discovery only"
   },
   {
     "id": "tvmaze-5439",
@@ -5511,13 +5511,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/22/55677.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Prisoner",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 93,
-    "source": "TVmaze rating 8.3 · Ended · AU · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.3 · Ended · AU · discovery only"
   },
   {
     "id": "tvmaze-499",
@@ -5539,13 +5539,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/4/10311.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Married...%20with%20Children",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 99,
-    "source": "TVmaze rating 8.2 · Ended · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.2 · Ended · US · discovery only"
   },
   {
     "id": "tvmaze-501",
@@ -5567,13 +5567,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/4/10327.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Northern%20Exposure",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 96,
-    "source": "TVmaze rating 8.2 · Ended · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.2 · Ended · US · discovery only"
   },
   {
     "id": "tvmaze-506",
@@ -5596,13 +5596,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/90/226251.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Charmed",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 99,
-    "source": "TVmaze rating 8.2 · Ended · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.2 · Ended · US · discovery only"
   },
   {
     "id": "tvmaze-1157",
@@ -5625,13 +5625,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/6/17403.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=North%20and%20South",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 67,
-    "source": "TVmaze rating 8.2 · Ended · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.2 · Ended · US · discovery only"
   },
   {
     "id": "tvmaze-1166",
@@ -5654,13 +5654,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/6/17471.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Agatha%20Christie%20Poirot",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 98,
-    "source": "TVmaze rating 8.2 · Ended · GB · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.2 · Ended · GB · discovery only"
   },
   {
     "id": "tvmaze-2076",
@@ -5680,13 +5680,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/211/529281.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Inside%20the%20Actors%20Studio",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 87,
-    "source": "TVmaze rating 8.2 · Ended · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.2 · Ended · US · discovery only"
   },
   {
     "id": "tvmaze-4042",
@@ -5709,20 +5709,20 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/19/49618.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=The%20Addams%20Family",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 93,
-    "source": "TVmaze rating 8.2 · Ended · US · where-to-watch via JustWatch"
+    "source": "TVmaze rating 8.2 · Ended · US · discovery only"
   },
   {
     "id": "tvmaze-90258",
     "title": "Girl from Nowhere: The Reset",
     "type": "series",
     "year": 2026,
-    "rating": 7.5,
+    "rating": null,
     "duration": 40,
     "genres": [
       "SEA",
@@ -5739,13 +5739,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/616/1541907.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Girl%20from%20Nowhere%3A%20The%20Reset",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 84,
-    "source": "TVmaze rating 7.5 · Ended · TH · where-to-watch via JustWatch"
+    "source": "TVmaze · unrated · Ended · TH · discovery only"
   },
   {
     "id": "tvmaze-39022",
@@ -5770,20 +5770,20 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/268/672009.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=The%20Gifted",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 59,
-    "source": "TVmaze rating 7.9 · Ended · TH · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.9 · Ended · TH · discovery only"
   },
   {
     "id": "tvmaze-10364",
     "title": "Hormones",
     "type": "series",
     "year": 2013,
-    "rating": 7.5,
+    "rating": null,
     "duration": 60,
     "genres": [
       "SEA",
@@ -5800,13 +5800,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/35/87848.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Hormones",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 37,
-    "source": "TVmaze rating 7.5 · Ended · TH · where-to-watch via JustWatch"
+    "source": "TVmaze · unrated · Ended · TH · discovery only"
   },
   {
     "id": "tvmaze-44467",
@@ -5830,20 +5830,20 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/266/666645.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=2gether%20The%20Series",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 60,
-    "source": "TVmaze rating 7.6 · Ended · TH · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.6 · Ended · TH · discovery only"
   },
   {
     "id": "tvmaze-52218",
     "title": "F4 Thailand: Boys Over Flowers",
     "type": "series",
     "year": 2021,
-    "rating": 7.5,
+    "rating": null,
     "duration": 80,
     "genres": [
       "SEA",
@@ -5860,13 +5860,13 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/380/950424.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=F4%20Thailand%3A%20Boys%20Over%20Flowers",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 85,
-    "source": "TVmaze rating 7.5 · Ended · TH · where-to-watch via JustWatch"
+    "source": "TVmaze · unrated · Ended · TH · discovery only"
   },
   {
     "id": "tvmaze-54158",
@@ -5891,20 +5891,20 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/402/1006163.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=KinnPorsche",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 79,
-    "source": "TVmaze rating 7.7 · Ended · TH · where-to-watch via JustWatch"
+    "source": "TVmaze rating 7.7 · Ended · TH · discovery only"
   },
   {
     "id": "tvmaze-49151",
     "title": "Bad Genius: The Series",
     "type": "series",
     "year": 2020,
-    "rating": 7.5,
+    "rating": null,
     "duration": 60,
     "genres": [
       "SEA",
@@ -5919,20 +5919,20 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/618/1547212.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Bad%20Genius%3A%20The%20Series",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 78,
-    "source": "TVmaze rating 7.5 · Ended · TH · where-to-watch via JustWatch"
+    "source": "TVmaze · unrated · Ended · TH · discovery only"
   },
   {
     "id": "tvmaze-91218",
     "title": "Incognito",
     "type": "series",
     "year": 2025,
-    "rating": 7.5,
+    "rating": null,
     "duration": 30,
     "genres": [
       "SEA",
@@ -5947,612 +5947,2210 @@
     "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/620/1551397.jpg",
     "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://www.justwatch.com/us/search?q=Incognito",
+    "watchUrl": null,
     "downloadUrl": null,
     "featured": false,
     "trend": null,
     "trendCheckedAt": null,
     "popularity": 7,
-    "source": "TVmaze rating 7.5 · Ended · PH · where-to-watch via JustWatch"
+    "source": "TVmaze · unrated · Ended · PH · discovery only"
   },
   {
-    "id": "archive-sex_madness",
-    "title": "Sex Madness",
+    "id": "trend-avengers-doomsday",
+    "title": "Avengers: Doomsday",
     "type": "movie",
-    "year": 1938,
+    "year": 2026,
     "rating": null,
-    "duration": null,
     "genres": [
-      "Classics",
-      "International"
+      "Trending",
+      "International",
+      "Action"
     ],
-    "synopsis": "Public-domain feature film from Internet Archive.",
-    "poster": [
-      "#152e35",
-      "#d69e63"
-    ],
-    "posterUrl": "https://archive.org/services/img/sex_madness",
-    "streamUrl": "https://archive.org/download/sex_madness/sex_madness.mp4",
-    "embedUrl": null,
-    "watchUrl": "https://archive.org/details/sex_madness",
-    "downloadUrl": "https://archive.org/download/sex_madness/sex_madness.mp4",
-    "featured": false,
-    "popularity": 3734677,
-    "source": "Internet Archive · public domain · direct play"
-  },
-  {
-    "id": "archive-charlie_chaplin_film_fest",
-    "title": "Charlie Chaplin Festival",
-    "type": "movie",
-    "year": 1938,
-    "rating": null,
-    "duration": null,
-    "genres": [
-      "Classics",
-      "International"
-    ],
-    "synopsis": "Public-domain feature film from Internet Archive.",
-    "poster": [
-      "#3a2e22",
-      "#e0b36a"
-    ],
-    "posterUrl": "https://archive.org/services/img/charlie_chaplin_film_fest",
-    "streamUrl": "https://archive.org/download/charlie_chaplin_film_fest/charlie_chaplin_film_fest.mp4",
-    "embedUrl": null,
-    "watchUrl": "https://archive.org/details/charlie_chaplin_film_fest",
-    "downloadUrl": "https://archive.org/download/charlie_chaplin_film_fest/charlie_chaplin_film_fest.mp4",
-    "featured": false,
-    "popularity": 1521441,
-    "source": "Internet Archive · public domain · direct play"
-  },
-  {
-    "id": "archive-TheFastandtheFuriousJohnIreland1954goofyrip",
-    "title": "The Fast And The Furious",
-    "type": "movie",
-    "year": 1955,
-    "rating": null,
-    "duration": null,
-    "genres": [
-      "Classics",
-      "International"
-    ],
-    "synopsis": "Public-domain feature film from Internet Archive.",
+    "synopsis": "No.1 at US/Korea box office New Year 2027 weekend.",
     "poster": [
       "#25323e",
       "#a55c50"
     ],
-    "posterUrl": "https://archive.org/services/img/TheFastandtheFuriousJohnIreland1954goofyrip",
-    "streamUrl": "https://archive.org/download/TheFastandtheFuriousJohnIreland1954goofyrip/TheFastandtheFuriousJohnIreland1954goofyrip.mp4",
+    "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://archive.org/details/TheFastandtheFuriousJohnIreland1954goofyrip",
-    "downloadUrl": "https://archive.org/download/TheFastandtheFuriousJohnIreland1954goofyrip/TheFastandtheFuriousJohnIreland1954goofyrip.mp4",
-    "featured": false,
-    "popularity": 1488514,
-    "source": "Internet Archive · public domain · direct play"
+    "watchUrl": null,
+    "downloadUrl": null,
+    "featured": true,
+    "trend": 100,
+    "source": "Box office reports 2026-12-30/31 · where-to-watch via JustWatch",
+    "duration": null
   },
   {
-    "id": "archive-Dr.Sex",
-    "title": "Dr. Sex.",
+    "id": "trend-jumanji-open-world",
+    "title": "Jumanji: Open World",
     "type": "movie",
-    "year": null,
+    "year": 2026,
     "rating": null,
-    "duration": null,
     "genres": [
-      "Classics",
-      "International"
+      "Trending",
+      "International",
+      "Adventure"
     ],
-    "synopsis": "Public-domain feature film from Internet Archive.",
+    "synopsis": "No.2 US box office, New Year 2027 weekend.",
     "poster": [
       "#2e4423",
       "#e8c96a"
     ],
-    "posterUrl": "https://archive.org/services/img/Dr.Sex",
-    "streamUrl": "https://archive.org/download/Dr.Sex/Dr.Sex.mp4",
+    "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://archive.org/details/Dr.Sex",
-    "downloadUrl": "https://archive.org/download/Dr.Sex/Dr.Sex.mp4",
+    "watchUrl": null,
+    "downloadUrl": null,
     "featured": false,
-    "popularity": 1375700,
-    "source": "Internet Archive · public domain · direct play"
+    "trend": 90,
+    "source": "Box office reports 2026-12-30 · where-to-watch via JustWatch",
+    "duration": null
   },
   {
-    "id": "archive-his_girl_friday",
-    "title": "His Girl Friday",
+    "id": "trend-dune-part-three",
+    "title": "Dune: Part Three",
     "type": "movie",
-    "year": 1940,
+    "year": 2026,
     "rating": null,
-    "duration": null,
     "genres": [
-      "Classics",
-      "International"
+      "Trending",
+      "International",
+      "Sci-Fi"
     ],
-    "synopsis": "Public-domain feature film from Internet Archive.",
-    "poster": [
-      "#33261e",
-      "#c98a5a"
-    ],
-    "posterUrl": "https://archive.org/services/img/his_girl_friday",
-    "streamUrl": "https://archive.org/download/his_girl_friday/his_girl_friday.mp4",
-    "embedUrl": null,
-    "watchUrl": "https://archive.org/details/his_girl_friday",
-    "downloadUrl": "https://archive.org/download/his_girl_friday/his_girl_friday.mp4",
-    "featured": false,
-    "popularity": 1339523,
-    "source": "Internet Archive · public domain · direct play"
-  },
-  {
-    "id": "archive-VoyagetothePlanetofPrehistoricWomen",
-    "title": "Voyage to the Planet of Prehistoric Women",
-    "type": "movie",
-    "year": 1967,
-    "rating": null,
-    "duration": null,
-    "genres": [
-      "Classics",
-      "International"
-    ],
-    "synopsis": "Public-domain feature film from Internet Archive.",
-    "poster": [
-      "#1c1c22",
-      "#9fb4a4"
-    ],
-    "posterUrl": "https://archive.org/services/img/VoyagetothePlanetofPrehistoricWomen",
-    "streamUrl": "https://archive.org/download/VoyagetothePlanetofPrehistoricWomen/VoyagetothePlanetofPrehistoricWomen.mp4",
-    "embedUrl": null,
-    "watchUrl": "https://archive.org/details/VoyagetothePlanetofPrehistoricWomen",
-    "downloadUrl": "https://archive.org/download/VoyagetothePlanetofPrehistoricWomen/VoyagetothePlanetofPrehistoricWomen.mp4",
-    "featured": false,
-    "popularity": 1173034,
-    "source": "Internet Archive · public domain · direct play"
-  },
-  {
-    "id": "archive-house_on_haunted_hill_ipod",
-    "title": "House on Haunted Hill",
-    "type": "movie",
-    "year": 1959,
-    "rating": null,
-    "duration": null,
-    "genres": [
-      "Classics",
-      "International"
-    ],
-    "synopsis": "Public-domain feature film from Internet Archive.",
-    "poster": [
-      "#152e35",
-      "#d69e63"
-    ],
-    "posterUrl": "https://archive.org/services/img/house_on_haunted_hill_ipod",
-    "streamUrl": "https://archive.org/download/house_on_haunted_hill_ipod/house_on_haunted_hill.mp4",
-    "embedUrl": null,
-    "watchUrl": "https://archive.org/details/house_on_haunted_hill_ipod",
-    "downloadUrl": "https://archive.org/download/house_on_haunted_hill_ipod/house_on_haunted_hill.mp4",
-    "featured": false,
-    "popularity": 1061905,
-    "source": "Internet Archive · public domain · direct play"
-  },
-  {
-    "id": "archive-JungleBook",
-    "title": "Jungle Book",
-    "type": "movie",
-    "year": 1942,
-    "rating": null,
-    "duration": null,
-    "genres": [
-      "Classics",
-      "International"
-    ],
-    "synopsis": "Public-domain feature film from Internet Archive.",
+    "synopsis": "No.3 US box office, New Year 2027 weekend.",
     "poster": [
       "#3a2e22",
       "#e0b36a"
     ],
-    "posterUrl": "https://archive.org/services/img/JungleBook",
-    "streamUrl": "https://archive.org/download/JungleBook/Jungle_Book.mp4",
+    "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://archive.org/details/JungleBook",
-    "downloadUrl": "https://archive.org/download/JungleBook/Jungle_Book.mp4",
+    "watchUrl": null,
+    "downloadUrl": null,
     "featured": false,
-    "popularity": 1025847,
-    "source": "Internet Archive · public domain · direct play"
+    "trend": 85,
+    "source": "Box office reports 2026-12-30 · where-to-watch via JustWatch",
+    "duration": null
   },
   {
-    "id": "archive-reefer_madness1938",
-    "title": "Reefer Madness",
+    "id": "trend-irandu-vaanam",
+    "title": "Irandu Vaanam",
     "type": "movie",
-    "year": 1938,
+    "year": 2026,
     "rating": null,
-    "duration": null,
     "genres": [
-      "Classics",
-      "International"
+      "Trending",
+      "Asia",
+      "Tamil"
     ],
-    "synopsis": "Public-domain feature film from Internet Archive.",
-    "poster": [
-      "#25323e",
-      "#a55c50"
-    ],
-    "posterUrl": "https://archive.org/services/img/reefer_madness1938",
-    "streamUrl": "https://archive.org/download/reefer_madness1938/reefer_madness1938.mp4",
-    "embedUrl": null,
-    "watchUrl": "https://archive.org/details/reefer_madness1938",
-    "downloadUrl": "https://archive.org/download/reefer_madness1938/reefer_madness1938.mp4",
-    "featured": false,
-    "popularity": 1019670,
-    "source": "Internet Archive · public domain · direct play"
-  },
-  {
-    "id": "archive-Sita_Sings_the_Blues",
-    "title": "Sita Sings the Blues",
-    "type": "movie",
-    "year": 2008,
-    "rating": null,
-    "duration": null,
-    "genres": [
-      "Classics",
-      "International"
-    ],
-    "synopsis": "Public-domain feature film from Internet Archive.",
-    "poster": [
-      "#2e4423",
-      "#e8c96a"
-    ],
-    "posterUrl": "https://archive.org/services/img/Sita_Sings_the_Blues",
-    "streamUrl": "https://archive.org/download/Sita_Sings_the_Blues/SITA_SINGS_MOVIE_ONLY.mp4",
-    "embedUrl": null,
-    "watchUrl": "https://archive.org/details/Sita_Sings_the_Blues",
-    "downloadUrl": "https://archive.org/download/Sita_Sings_the_Blues/SITA_SINGS_MOVIE_ONLY.mp4",
-    "featured": false,
-    "popularity": 956147,
-    "source": "Internet Archive · public domain · direct play"
-  },
-  {
-    "id": "archive-utopia",
-    "title": "Utopia",
-    "type": "movie",
-    "year": 1951,
-    "rating": null,
-    "duration": null,
-    "genres": [
-      "Classics",
-      "International"
-    ],
-    "synopsis": "Public-domain feature film from Internet Archive.",
+    "synopsis": "India box office leader, 1 Jan 2027 advance sales.",
     "poster": [
       "#33261e",
       "#c98a5a"
     ],
-    "posterUrl": "https://archive.org/services/img/utopia",
-    "streamUrl": "https://archive.org/download/utopia/Utopia.mp4",
+    "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://archive.org/details/utopia",
-    "downloadUrl": "https://archive.org/download/utopia/Utopia.mp4",
+    "watchUrl": null,
+    "downloadUrl": null,
     "featured": false,
-    "popularity": 935110,
-    "source": "Internet Archive · public domain · direct play"
+    "trend": 80,
+    "source": "India box office 2027-01-01 · where-to-watch via JustWatch",
+    "duration": null
   },
   {
-    "id": "archive-The_Pied_Piper_of_Hamelin",
-    "title": "The Pied Piper of Hamelin",
+    "id": "asia-parasite",
+    "title": "Parasite",
     "type": "movie",
-    "year": 1957,
-    "rating": null,
-    "duration": null,
+    "year": 2019,
+    "rating": 8.5,
     "genres": [
-      "Classics",
-      "International"
+      "Asia",
+      "Korean",
+      "Thriller"
     ],
-    "synopsis": "Public-domain feature film from Internet Archive.",
-    "poster": [
-      "#1c1c22",
-      "#9fb4a4"
-    ],
-    "posterUrl": "https://archive.org/services/img/The_Pied_Piper_of_Hamelin",
-    "streamUrl": "https://archive.org/download/The_Pied_Piper_of_Hamelin/pied.mp4",
-    "embedUrl": null,
-    "watchUrl": "https://archive.org/details/The_Pied_Piper_of_Hamelin",
-    "downloadUrl": "https://archive.org/download/The_Pied_Piper_of_Hamelin/pied.mp4",
-    "featured": false,
-    "popularity": 930923,
-    "source": "Internet Archive · public domain · direct play"
-  },
-  {
-    "id": "archive-Escape_From_Sobibor.avi",
-    "title": "Escape From Sobibor",
-    "type": "movie",
-    "year": 1987,
-    "rating": null,
-    "duration": null,
-    "genres": [
-      "Classics",
-      "International"
-    ],
-    "synopsis": "Public-domain feature film from Internet Archive.",
+    "synopsis": "Top-rated Korean film; Best Picture winner.",
     "poster": [
       "#152e35",
       "#d69e63"
     ],
-    "posterUrl": "https://archive.org/services/img/Escape_From_Sobibor.avi",
-    "streamUrl": "https://archive.org/download/Escape_From_Sobibor.avi/Escape_from_Sobibor.mp4",
+    "streamUrl": null,
     "embedUrl": null,
-    "watchUrl": "https://archive.org/details/Escape_From_Sobibor.avi",
-    "downloadUrl": "https://archive.org/download/Escape_From_Sobibor.avi/Escape_from_Sobibor.mp4",
-    "featured": false,
-    "popularity": 914367,
-    "source": "Internet Archive · public domain · direct play"
+    "watchUrl": null,
+    "downloadUrl": null,
+    "featured": true,
+    "source": "IMDb rating 8.5 (reported) · where-to-watch via JustWatch",
+    "duration": null
   },
   {
-    "id": "archive-nazi_concentration_camps",
-    "title": "Nazi Concentration Camps",
+    "id": "asia-oldboy",
+    "title": "Oldboy",
+    "type": "movie",
+    "year": 2003,
+    "rating": 8.3,
+    "genres": [
+      "Asia",
+      "Korean",
+      "Thriller",
+      "Classics"
+    ],
+    "synopsis": "Korean revenge thriller landmark.",
+    "poster": [
+      "#1c1c22",
+      "#9fb4a4"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": null,
+    "downloadUrl": null,
+    "featured": false,
+    "source": "IMDb rating 8.3 (reported) · where-to-watch via JustWatch",
+    "duration": null
+  },
+  {
+    "id": "asia-spirited-away",
+    "title": "Spirited Away",
+    "type": "movie",
+    "year": 2001,
+    "rating": 8.6,
+    "genres": [
+      "Asia",
+      "Japanese",
+      "Animation"
+    ],
+    "synopsis": "Top-rated Japanese film, Studio Ghibli.",
+    "poster": [
+      "#25323e",
+      "#a8c8e8"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": null,
+    "downloadUrl": null,
+    "featured": true,
+    "source": "IMDb rating 8.6 (reported) · where-to-watch via JustWatch",
+    "duration": null
+  },
+  {
+    "id": "asia-seven-samurai",
+    "title": "Seven Samurai",
+    "type": "movie",
+    "year": 1954,
+    "rating": 8.6,
+    "genres": [
+      "Asia",
+      "Japanese",
+      "Classics"
+    ],
+    "synopsis": "Kurosawa classic; No.1 international list (Stacker).",
+    "poster": [
+      "#3a2e22",
+      "#e0b36a"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": null,
+    "downloadUrl": null,
+    "featured": false,
+    "source": "IMDb rating 8.6 (reported) · where-to-watch via JustWatch",
+    "duration": null
+  },
+  {
+    "id": "asia-high-and-low",
+    "title": "High and Low",
+    "type": "movie",
+    "year": 1963,
+    "rating": 8.4,
+    "genres": [
+      "Asia",
+      "Japanese",
+      "Classics",
+      "Crime"
+    ],
+    "synopsis": "Kurosawa crime classic.",
+    "poster": [
+      "#1c1c22",
+      "#9fb4a4"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": null,
+    "downloadUrl": null,
+    "featured": false,
+    "source": "IMDb rating 8.4 (reported) · where-to-watch via JustWatch",
+    "duration": null
+  },
+  {
+    "id": "asia-gangs-of-wasseypur",
+    "title": "Gangs of Wasseypur",
+    "type": "movie",
+    "year": 2012,
+    "rating": 8.2,
+    "genres": [
+      "Asia",
+      "Indian",
+      "Crime"
+    ],
+    "synopsis": "Indian crime epic in two parts.",
+    "poster": [
+      "#33261e",
+      "#c98a5a"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": null,
+    "downloadUrl": null,
+    "featured": false,
+    "source": "IMDb rating 8.2 (reported) · where-to-watch via JustWatch",
+    "duration": null
+  },
+  {
+    "id": "asia-crouching-tiger",
+    "title": "Crouching Tiger, Hidden Dragon",
+    "type": "movie",
+    "year": 2000,
+    "rating": 7.8,
+    "genres": [
+      "Asia",
+      "Chinese",
+      "Action"
+    ],
+    "synopsis": "Wuxia landmark.",
+    "poster": [
+      "#2e4423",
+      "#e8c96a"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": null,
+    "downloadUrl": null,
+    "featured": false,
+    "source": "IMDb rating 7.8 (reported) · where-to-watch via JustWatch",
+    "duration": null
+  },
+  {
+    "id": "asia-in-the-mood-for-love",
+    "title": "In the Mood for Love",
+    "type": "movie",
+    "year": 2000,
+    "rating": 8.8,
+    "genres": [
+      "Asia",
+      "Hong Kong",
+      "Romance"
+    ],
+    "synopsis": "Wong Kar-wai romance; Letterboxd 4.4/5 shown as 8.8/10.",
+    "poster": [
+      "#4a2e3a",
+      "#e8a8c8"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": null,
+    "downloadUrl": null,
+    "featured": false,
+    "source": "Letterboxd 4.4/5 (reported) · where-to-watch via JustWatch",
+    "duration": null
+  },
+  {
+    "id": "asia-the-handmaiden",
+    "title": "The Handmaiden",
+    "type": "movie",
+    "year": 2016,
+    "rating": 8.8,
+    "genres": [
+      "Asia",
+      "Korean",
+      "Thriller"
+    ],
+    "synopsis": "Park Chan-wook thriller; Letterboxd 4.4/5.",
+    "poster": [
+      "#25323e",
+      "#a55c50"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": null,
+    "downloadUrl": null,
+    "featured": false,
+    "source": "Letterboxd 4.4/5 (reported) · where-to-watch via JustWatch",
+    "duration": null
+  },
+  {
+    "id": "asia-memories-of-murder",
+    "title": "Memories of Murder",
+    "type": "movie",
+    "year": 2003,
+    "rating": 8.8,
+    "genres": [
+      "Asia",
+      "Korean",
+      "Crime"
+    ],
+    "synopsis": "Bong Joon-ho crime film; Letterboxd 4.4/5.",
+    "poster": [
+      "#152e35",
+      "#d69e63"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": null,
+    "downloadUrl": null,
+    "featured": false,
+    "source": "Letterboxd 4.4/5 (reported) · where-to-watch via JustWatch",
+    "duration": null
+  },
+  {
+    "id": "asia-grave-of-the-fireflies",
+    "title": "Grave of the Fireflies",
+    "type": "movie",
+    "year": 1988,
+    "rating": 9.0,
+    "genres": [
+      "Asia",
+      "Japanese",
+      "Animation",
+      "Classics"
+    ],
+    "synopsis": "Ghibli war drama; Letterboxd 4.5/5.",
+    "poster": [
+      "#3a2e22",
+      "#e0b36a"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": null,
+    "downloadUrl": null,
+    "featured": false,
+    "source": "Letterboxd 4.5/5 (reported) · where-to-watch via JustWatch",
+    "duration": null
+  },
+  {
+    "id": "asia-princess-mononoke",
+    "title": "Princess Mononoke",
+    "type": "movie",
+    "year": 1997,
+    "rating": 8.8,
+    "genres": [
+      "Asia",
+      "Japanese",
+      "Animation"
+    ],
+    "synopsis": "Ghibli epic; Letterboxd 4.4/5.",
+    "poster": [
+      "#2e4423",
+      "#e8c96a"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": null,
+    "downloadUrl": null,
+    "featured": false,
+    "source": "Letterboxd 4.4/5 (reported) · where-to-watch via JustWatch",
+    "duration": null
+  },
+  {
+    "id": "asia-perfect-blue",
+    "title": "Perfect Blue",
+    "type": "movie",
+    "year": 1997,
+    "rating": 8.8,
+    "genres": [
+      "Asia",
+      "Japanese",
+      "Animation",
+      "Thriller"
+    ],
+    "synopsis": "Satoshi Kon thriller; Letterboxd 4.4/5.",
+    "poster": [
+      "#25323e",
+      "#a8c8e8"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": null,
+    "downloadUrl": null,
+    "featured": false,
+    "source": "Letterboxd 4.4/5 (reported) · where-to-watch via JustWatch",
+    "duration": null
+  },
+  {
+    "id": "asia-akira",
+    "title": "Akira",
+    "type": "movie",
+    "year": 1988,
+    "rating": 8.6,
+    "genres": [
+      "Asia",
+      "Japanese",
+      "Animation",
+      "Classics"
+    ],
+    "synopsis": "Anime landmark; Letterboxd 4.3/5.",
+    "poster": [
+      "#4a2e2e",
+      "#e8a8a8"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": null,
+    "downloadUrl": null,
+    "featured": false,
+    "source": "Letterboxd 4.3/5 (reported) · where-to-watch via JustWatch",
+    "duration": null
+  },
+  {
+    "id": "asia-chungking-express",
+    "title": "Chungking Express",
+    "type": "movie",
+    "year": 1994,
+    "rating": 8.6,
+    "genres": [
+      "Asia",
+      "Hong Kong",
+      "Romance"
+    ],
+    "synopsis": "Wong Kar-wai; Letterboxd 4.3/5.",
+    "poster": [
+      "#152e35",
+      "#d69e63"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": null,
+    "downloadUrl": null,
+    "featured": false,
+    "source": "Letterboxd 4.3/5 (reported) · where-to-watch via JustWatch",
+    "duration": null
+  },
+  {
+    "id": "sea-bad-genius",
+    "title": "Bad Genius",
+    "type": "movie",
+    "year": 2017,
+    "rating": null,
+    "genres": [
+      "SEA",
+      "Thai",
+      "Thriller"
+    ],
+    "synopsis": "Thai exam-cheating thriller; 92% Rotten Tomatoes (reported).",
+    "poster": [
+      "#25323e",
+      "#a8c8e8"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": null,
+    "downloadUrl": null,
+    "featured": true,
+    "source": "SEA essential lists · where-to-watch via JustWatch",
+    "duration": null
+  },
+  {
+    "id": "sea-the-raid",
+    "title": "The Raid",
+    "type": "movie",
+    "year": 2011,
+    "rating": null,
+    "genres": [
+      "SEA",
+      "Indonesian",
+      "Action"
+    ],
+    "synopsis": "Indonesian action landmark.",
+    "poster": [
+      "#4a2e2e",
+      "#e8a8a8"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": null,
+    "downloadUrl": null,
+    "featured": false,
+    "source": "SEA essential lists · where-to-watch via JustWatch",
+    "duration": null
+  },
+  {
+    "id": "sea-grandma-dies",
+    "title": "How to Make Millions Before Grandma Dies",
+    "type": "movie",
+    "year": 2024,
+    "rating": null,
+    "genres": [
+      "SEA",
+      "Thai",
+      "Drama"
+    ],
+    "synopsis": "Thai family drama hit.",
+    "poster": [
+      "#2e4423",
+      "#e8c96a"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": null,
+    "downloadUrl": null,
+    "featured": false,
+    "source": "SEA essential lists · where-to-watch via JustWatch",
+    "duration": null
+  },
+  {
+    "id": "sea-marlina",
+    "title": "Marlina the Murderer in Four Acts",
+    "type": "movie",
+    "year": 2017,
+    "rating": null,
+    "genres": [
+      "SEA",
+      "Indonesian",
+      "Drama"
+    ],
+    "synopsis": "Indonesian feminist western.",
+    "poster": [
+      "#3a2e22",
+      "#e0b36a"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": null,
+    "downloadUrl": null,
+    "featured": false,
+    "source": "SEA essential lists · where-to-watch via JustWatch",
+    "duration": null
+  },
+  {
+    "id": "sea-uncle-boonmee",
+    "title": "Uncle Boonmee Who Can Recall His Past Lives",
+    "type": "movie",
+    "year": 2010,
+    "rating": null,
+    "genres": [
+      "SEA",
+      "Thai",
+      "Drama"
+    ],
+    "synopsis": "Palme d'Or winner.",
+    "poster": [
+      "#152e35",
+      "#d69e63"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": null,
+    "downloadUrl": null,
+    "featured": false,
+    "source": "SEA essential lists · where-to-watch via JustWatch",
+    "duration": null
+  },
+  {
+    "id": "sea-road-to-mandalay",
+    "title": "The Road to Mandalay",
+    "type": "movie",
+    "year": 2016,
+    "rating": null,
+    "genres": [
+      "SEA",
+      "Myanmar",
+      "Drama"
+    ],
+    "synopsis": "Myanmar migrants in Thailand; Myanmar Oscar submission.",
+    "poster": [
+      "#33261e",
+      "#c98a5a"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": null,
+    "downloadUrl": null,
+    "featured": false,
+    "source": "SEA essential lists · where-to-watch via JustWatch",
+    "duration": null
+  },
+  {
+    "id": "sea-ilo-ilo",
+    "title": "Ilo Ilo",
+    "type": "movie",
+    "year": 2013,
+    "rating": null,
+    "genres": [
+      "SEA",
+      "Singapore",
+      "Drama"
+    ],
+    "synopsis": "Singapore family drama, Camera d'Or.",
+    "poster": [
+      "#25323e",
+      "#a55c50"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": null,
+    "downloadUrl": null,
+    "featured": false,
+    "source": "SEA essential lists · where-to-watch via JustWatch",
+    "duration": null
+  },
+  {
+    "id": "sea-scent-green-papaya",
+    "title": "The Scent of Green Papaya",
+    "type": "movie",
+    "year": 1993,
+    "rating": null,
+    "genres": [
+      "SEA",
+      "Vietnamese",
+      "Classics",
+      "Drama"
+    ],
+    "synopsis": "Vietnamese classic.",
+    "poster": [
+      "#2e4423",
+      "#e8c96a"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": null,
+    "downloadUrl": null,
+    "featured": false,
+    "source": "SEA essential lists · where-to-watch via JustWatch",
+    "duration": null
+  },
+  {
+    "id": "sea-act-of-killing",
+    "title": "The Act of Killing",
+    "type": "movie",
+    "year": 2012,
+    "rating": null,
+    "genres": [
+      "SEA",
+      "Indonesian",
+      "Documentary"
+    ],
+    "synopsis": "BAFTA-winning documentary.",
+    "poster": [
+      "#1c1c22",
+      "#9fb4a4"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": null,
+    "downloadUrl": null,
+    "featured": false,
+    "source": "SEA essential lists · where-to-watch via JustWatch",
+    "duration": null
+  },
+  {
+    "id": "intl-city-of-god",
+    "title": "City of God",
+    "type": "movie",
+    "year": 2002,
+    "rating": 8.6,
+    "genres": [
+      "International",
+      "Brazilian",
+      "Crime"
+    ],
+    "synopsis": "Brazilian crime landmark.",
+    "poster": [
+      "#3a2e22",
+      "#e0b36a"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": null,
+    "downloadUrl": null,
+    "featured": false,
+    "source": "IMDb rating 8.6 (reported) · where-to-watch via JustWatch",
+    "duration": null
+  },
+  {
+    "id": "gift-kdrama",
+    "title": "Gift",
+    "type": "series",
+    "year": 2026,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Asia",
+      "Korean",
+      "Ongoing",
+      "Sports",
+      "Fantasy"
+    ],
+    "synopsis": "Kim Woo-bin sports fantasy, 12 episodes, finale 10 Jan 2027, Netflix internationally.",
+    "poster": [
+      "#24382e",
+      "#a8e8c0"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": "https://www.netflix.com/",
+    "downloadUrl": null,
+    "featured": false,
+    "source": "Netflix · paid · Burmese sub unconfirmed",
+    "platform": "Netflix",
+    "nextEpisodeDate": "2027-01-02",
+    "episodeSchedule": "Sat-Sun 21:10 KST, finale 2027-01-10",
+    "burmeseSub": "unconfirmed",
+    "checkedAt": "2027-01-01",
+    "confidence": "high"
+  },
+  {
+    "id": "tantara",
+    "title": "Tantara",
+    "type": "series",
+    "year": 2026,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Asia",
+      "Korean",
+      "Drama"
+    ],
+    "synopsis": "Song Hye-kyo + Gong Yoo period drama, all 22 episodes out on Netflix since 25 Dec 2026.",
+    "poster": [
+      "#3a3224",
+      "#e8d8a8"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": "https://www.netflix.com/",
+    "downloadUrl": null,
+    "featured": true,
+    "source": "Netflix · paid · complete · Burmese sub unconfirmed",
+    "platform": "Netflix",
+    "nextEpisodeDate": null,
+    "episodeSchedule": "Complete 2026-12-25 (22 eps)",
+    "burmeseSub": "unconfirmed",
+    "checkedAt": "2027-01-01",
+    "confidence": "high"
+  },
+  {
+    "id": "portraits-of-delusion",
+    "title": "Portraits of Delusion",
+    "type": "series",
+    "year": 2027,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Asia",
+      "Korean",
+      "Ongoing",
+      "Mystery",
+      "Fantasy"
+    ],
+    "synopsis": "Suzy + Kim Seon-ho vampire mystery, Disney+ 6 Jan 2027. Myanmar not in Disney+ region lists found — do not promise Myanmar playback.",
+    "poster": [
+      "#2a2438",
+      "#b8a8e8"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": null,
+    "downloadUrl": null,
+    "featured": false,
+    "source": "Disney+ · Myanmar availability NOT confirmed",
+    "platform": "Disney+ (Myanmar unconfirmed)",
+    "nextEpisodeDate": "2027-01-06",
+    "episodeSchedule": "Eps1-4 2027-01-06, 5-7 2027-01-13, 8-9 finale 2027-01-20",
+    "burmeseSub": "unconfirmed",
+    "checkedAt": "2027-01-01",
+    "confidence": "high-date, low-Myanmar"
+  },
+  {
+    "id": "my-ghostly-running-mate",
+    "title": "My Ghostly Running Mate",
+    "type": "series",
+    "year": 2027,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Asia",
+      "Korean",
+      "Ongoing",
+      "Comedy",
+      "Fantasy"
+    ],
+    "synopsis": "Kim Seon-ho ghost comedy, tvN/Netflix from 16 Jan 2027.",
+    "poster": [
+      "#243038",
+      "#a8d8e8"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": "https://www.netflix.com/",
+    "downloadUrl": null,
+    "featured": false,
+    "source": "Netflix · paid · from 16 Jan 2027",
+    "platform": "Netflix",
+    "nextEpisodeDate": "2027-01-16",
+    "episodeSchedule": "Premiere 2027-01-16 Sat 21:10 KST, weekend",
+    "burmeseSub": "unconfirmed",
+    "checkedAt": "2027-01-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "blooming-cdrama",
+    "title": "Blooming",
+    "type": "series",
+    "year": 2027,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Asia",
+      "Chinese",
+      "Ongoing",
+      "Drama"
+    ],
+    "synopsis": "Chinese drama, 36 episodes, WeTV from 1 Jan 2027.",
+    "poster": [
+      "#38242e",
+      "#e8a8b8"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": "https://wetv.vip/",
+    "downloadUrl": null,
+    "featured": false,
+    "source": "WeTV · free selection/VIP · English subs, no Burmese found",
+    "platform": "WeTV",
+    "nextEpisodeDate": "2027-01-01",
+    "episodeSchedule": "Premiere 2027-01-01, 36 eps, daily schedule unconfirmed",
+    "burmeseSub": "no",
+    "checkedAt": "2027-01-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "us-in-wonderland",
+    "title": "Us in Wonderland",
+    "type": "series",
+    "year": 2026,
+    "rating": null,
+    "duration": 45,
+    "genres": [
+      "Asia",
+      "Chinese",
+      "Ongoing",
+      "Sci-Fi",
+      "Mystery"
+    ],
+    "synopsis": "Chinese infinite-flow sci-fi, 18 episodes, WeTV, finale 14 Jan 2027.",
+    "poster": [
+      "#243028",
+      "#a8e8d0"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": "https://wetv.vip/",
+    "downloadUrl": null,
+    "featured": false,
+    "source": "WeTV · VIP ahead, free delayed · no Burmese found",
+    "platform": "WeTV",
+    "nextEpisodeDate": "2027-01-02",
+    "episodeSchedule": "Ep9 2027-01-01,10 01-02,11 01-03,12 01-06,13 01-07,14 01-08,15 01-09,16 01-10,17 01-13,18 finale 01-14 (VIP)",
+    "burmeseSub": "no",
+    "checkedAt": "2027-01-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "immortalis-cdrama",
+    "title": "Immortalis",
+    "type": "series",
+    "year": 2027,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Asia",
+      "Chinese",
+      "Ongoing",
+      "Wuxia",
+      "Mystery"
+    ],
+    "synopsis": "Chinese wuxia mystery, iQIYI, tentative early Jan 2027 (reports differ 3 vs 7 Jan).",
+    "poster": [
+      "#30281c",
+      "#e0c888"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": "https://www.iq.com/",
+    "downloadUrl": null,
+    "featured": false,
+    "source": "iQIYI · tentative date · no Burmese found",
+    "platform": "iQIYI",
+    "nextEpisodeDate": "2027-01-07",
+    "episodeSchedule": "Tentative 2027-01-03 to 01-07, unconfirmed",
+    "burmeseSub": "no",
+    "checkedAt": "2027-01-01",
+    "confidence": "low"
+  },
+  {
+    "id": "fated-master-and-disciple",
+    "title": "Fated Master and Disciple",
+    "type": "series",
+    "year": 2027,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Asia",
+      "Chinese",
+      "Ongoing",
+      "Xianxia",
+      "Romance"
+    ],
+    "synopsis": "Chinese xianxia romance, iQIYI + WeTV, tentative mid Jan 2027.",
+    "poster": [
+      "#2c2438",
+      "#c8a8e8"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": "https://www.iq.com/",
+    "downloadUrl": null,
+    "featured": false,
+    "source": "iQIYI/WeTV · tentative · no Burmese found",
+    "platform": "iQIYI / WeTV",
+    "nextEpisodeDate": "2027-01-14",
+    "episodeSchedule": "Tentative 2027-01-09 to 01-14, unconfirmed",
+    "burmeseSub": "no",
+    "checkedAt": "2027-01-01",
+    "confidence": "low"
+  },
+  {
+    "id": "sakamoto-days-s2",
+    "title": "Sakamoto Days Season 2",
+    "type": "series",
+    "year": 2027,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Asia",
+      "Japanese",
+      "Anime",
+      "Ongoing",
+      "Action",
+      "Comedy"
+    ],
+    "synopsis": "Japanese anime season 2, Netflix from 18 Jan 2027.",
+    "poster": [
+      "#38301c",
+      "#e8c868"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": "https://www.netflix.com/",
+    "downloadUrl": null,
+    "featured": false,
+    "source": "Netflix · paid · from 18 Jan 2027",
+    "platform": "Netflix",
+    "nextEpisodeDate": "2027-01-18",
+    "episodeSchedule": "Premiere 2027-01-18, weekly expected",
+    "burmeseSub": "unconfirmed",
+    "checkedAt": "2027-01-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "from-neet-to-peak",
+    "title": "From NEET to Peak",
+    "type": "series",
+    "year": 2027,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Asia",
+      "Japanese",
+      "Romance",
+      "Comedy"
+    ],
+    "synopsis": "Japanese romantic drama, Netflix worldwide exclusive 21 Jan 2027.",
+    "poster": [
+      "#24383a",
+      "#a8e0e8"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": "https://www.netflix.com/",
+    "downloadUrl": null,
+    "featured": false,
+    "source": "Netflix · paid · worldwide 21 Jan 2027",
+    "platform": "Netflix",
+    "nextEpisodeDate": "2027-01-21",
+    "episodeSchedule": "Release 2027-01-21, episode pattern unconfirmed",
+    "burmeseSub": "unconfirmed",
+    "checkedAt": "2027-01-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "iruma-kun-irumafia",
+    "title": "Welcome to Demon School! Iruma-kun: IruMafia Edition",
+    "type": "series",
+    "year": 2027,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Asia",
+      "Japanese",
+      "Anime",
+      "Ongoing",
+      "Comedy"
+    ],
+    "synopsis": "Muse Asia YouTube simulcast Jan 2027; Myanmar in some Muse region lists, per-title check needed before embed.",
+    "poster": [
+      "#322438",
+      "#d8a8e8"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": "https://www.youtube.com/@MuseAsia",
+    "downloadUrl": null,
+    "featured": false,
+    "source": "Muse Asia YouTube · free · Myanmar per-title check needed",
+    "platform": "Muse Asia YouTube",
+    "nextEpisodeDate": "2027-01-05",
+    "episodeSchedule": "Ep1 2027-01-05 00:30 GMT+8, weekly",
+    "burmeseSub": "unconfirmed",
+    "checkedAt": "2027-01-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "shangri-la-frontier-s3",
+    "title": "Shangri-La Frontier Season 3",
+    "type": "series",
+    "year": 2027,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Asia",
+      "Japanese",
+      "Anime",
+      "Ongoing",
+      "Action"
+    ],
+    "synopsis": "Muse Asia simulcast from 10 Jan 2027; Myanmar per-title check needed.",
+    "poster": [
+      "#382c1c",
+      "#e8b868"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": "https://www.youtube.com/@MuseAsia",
+    "downloadUrl": null,
+    "featured": false,
+    "source": "Muse Asia · free where licensed · Myanmar check needed",
+    "platform": "Muse Asia",
+    "nextEpisodeDate": "2027-01-10",
+    "episodeSchedule": "Premiere 2027-01-10 16:30 GMT+8, weekly",
+    "burmeseSub": "unconfirmed",
+    "checkedAt": "2027-01-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "otherworldly-munchkin",
+    "title": "Otherworldly Munchkin",
+    "type": "series",
+    "year": 2027,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Asia",
+      "Japanese",
+      "Anime",
+      "Ongoing",
+      "Fantasy"
+    ],
+    "synopsis": "Muse Asia simulcast from 8 Jan 2027, Fridays; Myanmar per-title check needed.",
+    "poster": [
+      "#24382c",
+      "#a8e8b8"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": "https://www.youtube.com/@MuseAsia",
+    "downloadUrl": null,
+    "featured": false,
+    "source": "Muse Asia · free where licensed · Myanmar check needed",
+    "platform": "Muse Asia",
+    "nextEpisodeDate": "2027-01-08",
+    "episodeSchedule": "Premiere 2027-01-08 00:00 GMT+8, Fridays",
+    "burmeseSub": "unconfirmed",
+    "checkedAt": "2027-01-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "inherit-the-winds",
+    "title": "Inherit the Winds",
+    "type": "series",
+    "year": 2027,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Asia",
+      "Japanese",
+      "Anime",
+      "Ongoing"
+    ],
+    "synopsis": "Muse Asia broadcast from 11 Jan 2027; Myanmar per-title check needed.",
+    "poster": [
+      "#2e3424",
+      "#d8e8a8"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": "https://www.youtube.com/@MuseAsia",
+    "downloadUrl": null,
+    "featured": false,
+    "source": "Muse Asia · free where licensed · Myanmar check needed",
+    "platform": "Muse Asia",
+    "nextEpisodeDate": "2027-01-11",
+    "episodeSchedule": "Premiere 2027-01-11 00:00 GMT+8, weekly",
+    "burmeseSub": "unconfirmed",
+    "checkedAt": "2027-01-01",
+    "confidence": "low"
+  },
+  {
+    "id": "archive-ThePhantomoftheOpera",
+    "title": "The Phantom of the Opera",
+    "type": "movie",
+    "year": 1925,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Classics",
+      "Horror",
+      "International"
+    ],
+    "synopsis": "Public-domain classic from Internet Archive (http://creativecommons.org/licenses/publicdomain/).",
+    "poster": [
+      "#152e35",
+      "#d69e63"
+    ],
+    "posterUrl": "https://archive.org/services/img/ThePhantomoftheOpera",
+    "streamUrl": "https://archive.org/download/ThePhantomoftheOpera/Phantom_of_the_Opera_512kb.mp4",
+    "embedUrl": null,
+    "watchUrl": "https://archive.org/details/ThePhantomoftheOpera",
+    "downloadUrl": "https://archive.org/download/ThePhantomoftheOpera/Phantom_of_the_Opera_512kb.mp4",
+    "featured": false,
+    "source": "Internet Archive · http://creativecommons.org/licenses/publicdomain/ · direct play · verified 206 video/mp4"
+  },
+  {
+    "id": "archive-DasKabinettdesDoktorCaligariTheCabinetofDrCaligari",
+    "title": "The Cabinet of Dr. Caligari",
+    "type": "movie",
+    "year": 1920,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Classics",
+      "Horror",
+      "International"
+    ],
+    "synopsis": "Public-domain classic from Internet Archive (http://creativecommons.org/licenses/publicdomain/).",
+    "poster": [
+      "#3a2e22",
+      "#e0b36a"
+    ],
+    "posterUrl": "https://archive.org/services/img/DasKabinettdesDoktorCaligariTheCabinetofDrCaligari",
+    "streamUrl": "https://archive.org/download/DasKabinettdesDoktorCaligariTheCabinetofDrCaligari/The_Cabinet_of_Dr._Caligari_512kb.mp4",
+    "embedUrl": null,
+    "watchUrl": "https://archive.org/details/DasKabinettdesDoktorCaligariTheCabinetofDrCaligari",
+    "downloadUrl": "https://archive.org/download/DasKabinettdesDoktorCaligariTheCabinetofDrCaligari/The_Cabinet_of_Dr._Caligari_512kb.mp4",
+    "featured": false,
+    "source": "Internet Archive · http://creativecommons.org/licenses/publicdomain/ · direct play · verified 206 video/mp4"
+  },
+  {
+    "id": "archive-lost_world",
+    "title": "The Lost World",
+    "type": "movie",
+    "year": 1925,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Classics",
+      "Adventure",
+      "International"
+    ],
+    "synopsis": "Public-domain classic from Internet Archive (http://creativecommons.org/licenses/publicdomain/).",
+    "poster": [
+      "#25323e",
+      "#a55c50"
+    ],
+    "posterUrl": "https://archive.org/services/img/lost_world",
+    "streamUrl": "https://archive.org/download/lost_world/lost_world.mp4",
+    "embedUrl": null,
+    "watchUrl": "https://archive.org/details/lost_world",
+    "downloadUrl": "https://archive.org/download/lost_world/lost_world.mp4",
+    "featured": false,
+    "source": "Internet Archive · http://creativecommons.org/licenses/publicdomain/ · direct play · verified 206 video/mp4"
+  },
+  {
+    "id": "archive-20000LeaguesUndertheSea",
+    "title": "20,000 Leagues Under the Sea",
+    "type": "movie",
+    "year": 1916,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Classics",
+      "Adventure",
+      "International"
+    ],
+    "synopsis": "Public-domain classic from Internet Archive (http://creativecommons.org/licenses/publicdomain/).",
+    "poster": [
+      "#2e4423",
+      "#e8c96a"
+    ],
+    "posterUrl": "https://archive.org/services/img/20000LeaguesUndertheSea",
+    "streamUrl": "https://archive.org/download/20000LeaguesUndertheSea/20000_Leagues_Under_the_Sea_512kb.mp4",
+    "embedUrl": null,
+    "watchUrl": "https://archive.org/details/20000LeaguesUndertheSea",
+    "downloadUrl": "https://archive.org/download/20000LeaguesUndertheSea/20000_Leagues_Under_the_Sea_512kb.mp4",
+    "featured": false,
+    "source": "Internet Archive · http://creativecommons.org/licenses/publicdomain/ · direct play · verified 206 video/mp4"
+  },
+  {
+    "id": "archive-gullivers_travels1939",
+    "title": "Gulliver's Travels",
+    "type": "movie",
+    "year": 1939,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Classics",
+      "Animation",
+      "Family"
+    ],
+    "synopsis": "Public-domain classic from Internet Archive (http://creativecommons.org/licenses/publicdomain/).",
+    "poster": [
+      "#33261e",
+      "#c98a5a"
+    ],
+    "posterUrl": "https://archive.org/services/img/gullivers_travels1939",
+    "streamUrl": "https://archive.org/download/gullivers_travels1939/gullivers_travels1939.mp4",
+    "embedUrl": null,
+    "watchUrl": "https://archive.org/details/gullivers_travels1939",
+    "downloadUrl": "https://archive.org/download/gullivers_travels1939/gullivers_travels1939.mp4",
+    "featured": false,
+    "source": "Internet Archive · http://creativecommons.org/licenses/publicdomain/ · direct play · verified 206 video/mp4"
+  },
+  {
+    "id": "archive-little_princess",
+    "title": "The Little Princess",
+    "type": "movie",
+    "year": 1939,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Classics",
+      "Drama",
+      "Family"
+    ],
+    "synopsis": "Public-domain classic from Internet Archive (http://creativecommons.org/licenses/publicdomain/).",
+    "poster": [
+      "#1c1c22",
+      "#9fb4a4"
+    ],
+    "posterUrl": "https://archive.org/services/img/little_princess",
+    "streamUrl": "https://archive.org/download/little_princess/little_princess.mp4",
+    "embedUrl": null,
+    "watchUrl": "https://archive.org/details/little_princess",
+    "downloadUrl": "https://archive.org/download/little_princess/little_princess.mp4",
+    "featured": false,
+    "source": "Internet Archive · http://creativecommons.org/licenses/publicdomain/ · direct play · verified 206 video/mp4"
+  },
+  {
+    "id": "archive-meet_john_doe",
+    "title": "Meet John Doe",
+    "type": "movie",
+    "year": 1941,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Classics",
+      "Drama"
+    ],
+    "synopsis": "Public-domain classic from Internet Archive (http://creativecommons.org/licenses/publicdomain/).",
+    "poster": [
+      "#152e35",
+      "#d69e63"
+    ],
+    "posterUrl": "https://archive.org/services/img/meet_john_doe",
+    "streamUrl": "https://archive.org/download/meet_john_doe/meet_john_doe_512kb.mp4",
+    "embedUrl": null,
+    "watchUrl": "https://archive.org/details/meet_john_doe",
+    "downloadUrl": "https://archive.org/download/meet_john_doe/meet_john_doe_512kb.mp4",
+    "featured": false,
+    "source": "Internet Archive · http://creativecommons.org/licenses/publicdomain/ · direct play · verified 206 video/mp4"
+  },
+  {
+    "id": "archive-ScarletStreet",
+    "title": "Scarlet Street",
     "type": "movie",
     "year": 1945,
     "rating": null,
     "duration": null,
     "genres": [
       "Classics",
-      "International"
+      "Crime",
+      "Noir"
     ],
-    "synopsis": "Public-domain feature film from Internet Archive.",
-    "poster": [
-      "#3a2e22",
-      "#e0b36a"
-    ],
-    "posterUrl": "https://archive.org/services/img/nazi_concentration_camps",
-    "streamUrl": "https://archive.org/download/nazi_concentration_camps/nazi_concentration_camps.mp4",
-    "embedUrl": null,
-    "watchUrl": "https://archive.org/details/nazi_concentration_camps",
-    "downloadUrl": "https://archive.org/download/nazi_concentration_camps/nazi_concentration_camps.mp4",
-    "featured": false,
-    "popularity": 867950,
-    "source": "Internet Archive · public domain · direct play"
-  },
-  {
-    "id": "archive-BloodyPitOfHorror",
-    "title": "Bloody Pit of Horror",
-    "type": "movie",
-    "year": 1965,
-    "rating": null,
-    "duration": null,
-    "genres": [
-      "Classics",
-      "International"
-    ],
-    "synopsis": "Public-domain feature film from Internet Archive.",
+    "synopsis": "Public-domain classic from Internet Archive (http://creativecommons.org/licenses/publicdomain/).",
     "poster": [
       "#25323e",
       "#a55c50"
     ],
-    "posterUrl": "https://archive.org/services/img/BloodyPitOfHorror",
-    "streamUrl": "https://archive.org/download/BloodyPitOfHorror/BloodyPitOfHorror.mp4",
+    "posterUrl": "https://archive.org/services/img/ScarletStreet",
+    "streamUrl": "https://archive.org/download/ScarletStreet/Scarlet_Street_512kb.mp4",
     "embedUrl": null,
-    "watchUrl": "https://archive.org/details/BloodyPitOfHorror",
-    "downloadUrl": "https://archive.org/download/BloodyPitOfHorror/BloodyPitOfHorror.mp4",
+    "watchUrl": "https://archive.org/details/ScarletStreet",
+    "downloadUrl": "https://archive.org/download/ScarletStreet/Scarlet_Street_512kb.mp4",
     "featured": false,
-    "popularity": 842336,
-    "source": "Internet Archive · public domain · direct play"
+    "source": "Internet Archive · http://creativecommons.org/licenses/publicdomain/ · direct play · verified 206 video/mp4"
   },
   {
-    "id": "archive-abraham_lincoln",
-    "title": "Abraham Lincoln",
+    "id": "archive-my_favorite_brunette",
+    "title": "My Favorite Brunette",
     "type": "movie",
-    "year": 1930,
+    "year": 1947,
     "rating": null,
     "duration": null,
     "genres": [
       "Classics",
-      "International"
+      "Comedy"
     ],
-    "synopsis": "Public-domain feature film from Internet Archive.",
-    "poster": [
-      "#2e4423",
-      "#e8c96a"
-    ],
-    "posterUrl": "https://archive.org/services/img/abraham_lincoln",
-    "streamUrl": "https://archive.org/download/abraham_lincoln/abraham_lincoln.mp4",
-    "embedUrl": null,
-    "watchUrl": "https://archive.org/details/abraham_lincoln",
-    "downloadUrl": "https://archive.org/download/abraham_lincoln/abraham_lincoln.mp4",
-    "featured": false,
-    "popularity": 821769,
-    "source": "Internet Archive · public domain · direct play"
-  },
-  {
-    "id": "archive-dressed_to_kill",
-    "title": "Dressed To Kill",
-    "type": "movie",
-    "year": 1946,
-    "rating": null,
-    "duration": null,
-    "genres": [
-      "Classics",
-      "International"
-    ],
-    "synopsis": "Public-domain feature film from Internet Archive.",
-    "poster": [
-      "#33261e",
-      "#c98a5a"
-    ],
-    "posterUrl": "https://archive.org/services/img/dressed_to_kill",
-    "streamUrl": "https://archive.org/download/dressed_to_kill/dressed_to_kill.mp4",
-    "embedUrl": null,
-    "watchUrl": "https://archive.org/details/dressed_to_kill",
-    "downloadUrl": "https://archive.org/download/dressed_to_kill/dressed_to_kill.mp4",
-    "featured": false,
-    "popularity": 804945,
-    "source": "Internet Archive · public domain · direct play"
-  },
-  {
-    "id": "archive-DiaryofaNudist",
-    "title": "Diary of a Nudist",
-    "type": "movie",
-    "year": 1961,
-    "rating": null,
-    "duration": null,
-    "genres": [
-      "Classics",
-      "International"
-    ],
-    "synopsis": "Public-domain feature film from Internet Archive.",
+    "synopsis": "Public-domain classic from Internet Archive (http://creativecommons.org/licenses/publicdomain/).",
     "poster": [
       "#1c1c22",
       "#9fb4a4"
     ],
-    "posterUrl": "https://archive.org/services/img/DiaryofaNudist",
-    "streamUrl": "https://archive.org/download/DiaryofaNudist/DiaryofaNudist.mp4",
+    "posterUrl": "https://archive.org/services/img/my_favorite_brunette",
+    "streamUrl": "https://archive.org/download/my_favorite_brunette/my_favorite_brunette.mp4",
     "embedUrl": null,
-    "watchUrl": "https://archive.org/details/DiaryofaNudist",
-    "downloadUrl": "https://archive.org/download/DiaryofaNudist/DiaryofaNudist.mp4",
+    "watchUrl": "https://archive.org/details/my_favorite_brunette",
+    "downloadUrl": "https://archive.org/download/my_favorite_brunette/my_favorite_brunette.mp4",
     "featured": false,
-    "popularity": 793387,
-    "source": "Internet Archive · public domain · direct play"
+    "source": "Internet Archive · http://creativecommons.org/licenses/publicdomain/ · direct play · verified 206 video/mp4"
   },
   {
-    "id": "archive-CHILD",
-    "title": "The Child Molester (1964)",
+    "id": "archive-doa_1949",
+    "title": "D.O.A.",
     "type": "movie",
-    "year": null,
+    "year": 1949,
     "rating": null,
     "duration": null,
     "genres": [
       "Classics",
-      "International"
+      "Crime",
+      "Noir"
     ],
-    "synopsis": "Public-domain feature film from Internet Archive.",
+    "synopsis": "Public-domain classic from Internet Archive (http://creativecommons.org/licenses/publicdomain/).",
     "poster": [
       "#152e35",
       "#d69e63"
     ],
-    "posterUrl": "https://archive.org/services/img/CHILD",
-    "streamUrl": "https://archive.org/download/CHILD/CHILD.mp4",
+    "posterUrl": "https://archive.org/services/img/doa_1949",
+    "streamUrl": "https://archive.org/download/doa_1949/doa_1949.mp4",
     "embedUrl": null,
-    "watchUrl": "https://archive.org/details/CHILD",
-    "downloadUrl": "https://archive.org/download/CHILD/CHILD.mp4",
+    "watchUrl": "https://archive.org/details/doa_1949",
+    "downloadUrl": "https://archive.org/download/doa_1949/doa_1949.mp4",
     "featured": false,
-    "popularity": 780308,
-    "source": "Internet Archive · public domain · direct play"
+    "source": "Internet Archive · http://creativecommons.org/licenses/publicdomain/ · direct play · verified 206 video/mp4"
   },
   {
-    "id": "archive-RecurringDinosaurInfestationFilms",
-    "title": "Recurring Dinosaur Infestation Films",
+    "id": "archive-Cyrano_DeBergerac",
+    "title": "Cyrano de Bergerac",
     "type": "movie",
-    "year": null,
+    "year": 1950,
     "rating": null,
     "duration": null,
     "genres": [
       "Classics",
+      "Drama",
       "International"
     ],
-    "synopsis": "Public-domain feature film from Internet Archive.",
+    "synopsis": "Public-domain classic from Internet Archive (http://creativecommons.org/licenses/publicdomain/).",
     "poster": [
       "#3a2e22",
       "#e0b36a"
     ],
-    "posterUrl": "https://archive.org/services/img/RecurringDinosaurInfestationFilms",
-    "streamUrl": "https://archive.org/download/RecurringDinosaurInfestationFilms/1.Godzilla-KingOfTheMonsters1956.mp4",
+    "posterUrl": "https://archive.org/services/img/Cyrano_DeBergerac",
+    "streamUrl": "https://archive.org/download/Cyrano_DeBergerac/Cyrano_De_Bergerac_512kb.mp4",
     "embedUrl": null,
-    "watchUrl": "https://archive.org/details/RecurringDinosaurInfestationFilms",
-    "downloadUrl": "https://archive.org/download/RecurringDinosaurInfestationFilms/1.Godzilla-KingOfTheMonsters1956.mp4",
+    "watchUrl": "https://archive.org/details/Cyrano_DeBergerac",
+    "downloadUrl": "https://archive.org/download/Cyrano_DeBergerac/Cyrano_De_Bergerac_512kb.mp4",
     "featured": false,
-    "popularity": 758700,
-    "source": "Internet Archive · public domain · direct play"
+    "source": "Internet Archive · http://creativecommons.org/licenses/publicdomain/ · direct play · verified 206 video/mp4"
   },
   {
-    "id": "archive-3stooges",
-    "title": "Three Stooges Episodes",
+    "id": "archive-royal_wedding",
+    "title": "Royal Wedding",
     "type": "movie",
-    "year": null,
+    "year": 1951,
     "rating": null,
     "duration": null,
     "genres": [
       "Classics",
-      "International"
+      "Musical",
+      "Romance"
     ],
-    "synopsis": "Public-domain feature film from Internet Archive.",
+    "synopsis": "Public-domain classic from Internet Archive (http://creativecommons.org/licenses/publicdomain/).",
     "poster": [
       "#25323e",
       "#a55c50"
     ],
-    "posterUrl": "https://archive.org/services/img/3stooges",
-    "streamUrl": "https://archive.org/download/3stooges/3stooges_NewApants2.mp4",
+    "posterUrl": "https://archive.org/services/img/royal_wedding",
+    "streamUrl": "https://archive.org/download/royal_wedding/royal_wedding.mp4",
     "embedUrl": null,
-    "watchUrl": "https://archive.org/details/3stooges",
-    "downloadUrl": "https://archive.org/download/3stooges/3stooges_NewApants2.mp4",
+    "watchUrl": "https://archive.org/details/royal_wedding",
+    "downloadUrl": "https://archive.org/download/royal_wedding/royal_wedding.mp4",
     "featured": false,
-    "popularity": 754480,
-    "source": "Internet Archive · public domain · direct play"
+    "source": "Internet Archive · http://creativecommons.org/licenses/publicdomain/ · direct play · verified 206 video/mp4"
   },
   {
-    "id": "archive-suddenly",
-    "title": "Suddenly",
+    "id": "archive-CarnivalofSouls",
+    "title": "Carnival of Souls",
     "type": "movie",
-    "year": 1954,
+    "year": 1962,
     "rating": null,
     "duration": null,
     "genres": [
       "Classics",
-      "International"
+      "Horror"
     ],
-    "synopsis": "Public-domain feature film from Internet Archive.",
+    "synopsis": "Public-domain classic from Internet Archive (http://creativecommons.org/licenses/publicdomain/).",
+    "poster": [
+      "#1c1c22",
+      "#9fb4a4"
+    ],
+    "posterUrl": "https://archive.org/services/img/CarnivalofSouls",
+    "streamUrl": "https://archive.org/download/CarnivalofSouls/CarnivalOfSouls.mp4",
+    "embedUrl": null,
+    "watchUrl": "https://archive.org/details/CarnivalofSouls",
+    "downloadUrl": "https://archive.org/download/CarnivalofSouls/CarnivalOfSouls.mp4",
+    "featured": false,
+    "source": "Internet Archive · http://creativecommons.org/licenses/publicdomain/ · direct play · verified 206 video/mp4"
+  },
+  {
+    "id": "archive-mclintok_widescreen",
+    "title": "McLintock!",
+    "type": "movie",
+    "year": 1963,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Classics",
+      "Western",
+      "Comedy"
+    ],
+    "synopsis": "Public-domain classic from Internet Archive (http://creativecommons.org/licenses/publicdomain/).",
+    "poster": [
+      "#152e35",
+      "#d69e63"
+    ],
+    "posterUrl": "https://archive.org/services/img/mclintok_widescreen",
+    "streamUrl": "https://archive.org/download/mclintok_widescreen/McLintock_512kb.mp4",
+    "embedUrl": null,
+    "watchUrl": "https://archive.org/details/mclintok_widescreen",
+    "downloadUrl": "https://archive.org/download/mclintok_widescreen/McLintock_512kb.mp4",
+    "featured": false,
+    "source": "Internet Archive · http://creativecommons.org/licenses/publicdomain/ · direct play · verified 206 video/mp4"
+  },
+  {
+    "id": "archive-TheFlyingDeuces",
+    "title": "The Flying Deuces",
+    "type": "movie",
+    "year": 1939,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Classics",
+      "Comedy"
+    ],
+    "synopsis": "Public-domain classic from Internet Archive (http://creativecommons.org/licenses/publicdomain/).",
     "poster": [
       "#2e4423",
       "#e8c96a"
     ],
-    "posterUrl": "https://archive.org/services/img/suddenly",
-    "streamUrl": "https://archive.org/download/suddenly/suddenly.mp4",
+    "posterUrl": "https://archive.org/services/img/TheFlyingDeuces",
+    "streamUrl": "https://archive.org/download/TheFlyingDeuces/The_Flying_Deuces.mp4",
     "embedUrl": null,
-    "watchUrl": "https://archive.org/details/suddenly",
-    "downloadUrl": "https://archive.org/download/suddenly/suddenly.mp4",
+    "watchUrl": "https://archive.org/details/TheFlyingDeuces",
+    "downloadUrl": "https://archive.org/download/TheFlyingDeuces/The_Flying_Deuces.mp4",
     "featured": false,
-    "popularity": 753530,
-    "source": "Internet Archive · public domain · direct play"
+    "source": "Internet Archive · http://creativecommons.org/licenses/publicdomain/ · direct play · verified 206 video/mp4"
   },
   {
-    "id": "archive-TheNakedWitch",
-    "title": "The Naked Witch",
+    "id": "archive-AsYouLikeIt1936",
+    "title": "As You Like It",
+    "type": "movie",
+    "year": 1936,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Classics",
+      "Drama",
+      "International"
+    ],
+    "synopsis": "Public-domain classic from Internet Archive (http://creativecommons.org/publicdomain/mark/1.0/).",
+    "poster": [
+      "#33261e",
+      "#c98a5a"
+    ],
+    "posterUrl": "https://archive.org/services/img/AsYouLikeIt1936",
+    "streamUrl": "https://archive.org/download/AsYouLikeIt1936/AsYouLikeIt_512kb.mp4",
+    "embedUrl": null,
+    "watchUrl": "https://archive.org/details/AsYouLikeIt1936",
+    "downloadUrl": "https://archive.org/download/AsYouLikeIt1936/AsYouLikeIt_512kb.mp4",
+    "featured": false,
+    "source": "Internet Archive · http://creativecommons.org/publicdomain/mark/1.0/ · direct play · verified 206 video/mp4"
+  },
+  {
+    "id": "archive-tarzans_revenge",
+    "title": "Tarzan's Revenge",
+    "type": "movie",
+    "year": 1938,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Classics",
+      "Adventure"
+    ],
+    "synopsis": "Public-domain classic from Internet Archive (http://creativecommons.org/licenses/publicdomain/).",
+    "poster": [
+      "#1c1c22",
+      "#9fb4a4"
+    ],
+    "posterUrl": "https://archive.org/services/img/tarzans_revenge",
+    "streamUrl": "https://archive.org/download/tarzans_revenge/tarzans_revenge.mp4",
+    "embedUrl": null,
+    "watchUrl": "https://archive.org/details/tarzans_revenge",
+    "downloadUrl": "https://archive.org/download/tarzans_revenge/tarzans_revenge.mp4",
+    "featured": false,
+    "source": "Internet Archive · http://creativecommons.org/licenses/publicdomain/ · direct play · verified 206 video/mp4"
+  },
+  {
+    "id": "commons-cosmos-laundromat",
+    "title": "Cosmos Laundromat",
+    "type": "movie",
+    "year": 2015,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Animation",
+      "International"
+    ],
+    "synopsis": "Blender Studio open movie via Wikimedia Commons.",
+    "poster": [
+      "#152e35",
+      "#d69e63"
+    ],
+    "posterUrl": null,
+    "streamUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/Cosmos_Laundromat_-_First_Cycle_-_Official_Blender_Foundation_release.webm",
+    "embedUrl": null,
+    "watchUrl": "https://commons.wikimedia.org/wiki/File%3ACosmos_Laundromat_-_First_Cycle_-_Official_Blender_Foundation_release.webm",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/Cosmos_Laundromat_-_First_Cycle_-_Official_Blender_Foundation_release.webm",
+    "featured": false,
+    "source": "Wikimedia Commons · CC BY-SA 3.0 · Blender Studio CC BY · direct play · verified 206 video/webm"
+  },
+  {
+    "id": "commons-sprite-fright",
+    "title": "Sprite Fright",
+    "type": "movie",
+    "year": 2021,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Animation",
+      "International"
+    ],
+    "synopsis": "Blender Studio open movie via Wikimedia Commons.",
+    "poster": [
+      "#3a2e22",
+      "#e0b36a"
+    ],
+    "posterUrl": null,
+    "streamUrl": "https://upload.wikimedia.org/wikipedia/commons/7/76/Sprite_Fright_-_Blender_Open_Movie-full_movie.webm",
+    "embedUrl": null,
+    "watchUrl": "https://commons.wikimedia.org/wiki/File%3ASprite_Fright_-_Blender_Open_Movie-full_movie.webm",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/7/76/Sprite_Fright_-_Blender_Open_Movie-full_movie.webm",
+    "featured": false,
+    "source": "Wikimedia Commons · CC BY 4.0 · Blender Studio CC BY · direct play · verified 206 video/webm"
+  },
+  {
+    "id": "yt-WGfElmzA2G0",
+    "title": "#မြန်မာဇာတ်ကား - ကြယ်ကလေးရဲ့နှင်တံ - ပြေတီဦး၊ နန္ဒာလှိုင်၊ ခင်လေးနွယ် - #myanmarmovies #pyaytioo",
     "type": "movie",
     "year": null,
     "rating": null,
     "duration": null,
     "genres": [
-      "Classics",
-      "International"
+      "Myanmar",
+      "SEA",
+      "Asia",
+      "Drama"
     ],
-    "synopsis": "Public-domain feature film from Internet Archive.",
+    "synopsis": "Official full movie on Mahar YouTube — plays in-app via official embed.",
+    "poster": [
+      "#2e4423",
+      "#e8c96a"
+    ],
+    "posterUrl": "https://i.ytimg.com/vi/WGfElmzA2G0/hqdefault.jpg",
+    "streamUrl": null,
+    "embedUrl": "https://www.youtube.com/embed/WGfElmzA2G0",
+    "watchUrl": "https://www.youtube.com/watch?v=WGfElmzA2G0",
+    "downloadUrl": null,
+    "featured": false,
+    "source": "Mahar official YouTube · embed verified via oEmbed 2027-01-01 · Myanmar play-test still needed per title"
+  },
+  {
+    "id": "yt-hK85SAMV1u8",
+    "title": "မြန်မာဇာတ်ကား - သိနေတယ်နော် - အောင်ရဲလင်း ၊ ရဲအောင် ၊ သက်မွန်မြင့် - Myanmar Movie - Love - Funny",
+    "type": "movie",
+    "year": null,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Myanmar",
+      "SEA",
+      "Asia",
+      "Drama"
+    ],
+    "synopsis": "Official full movie on Mahar YouTube — plays in-app via official embed.",
     "poster": [
       "#33261e",
       "#c98a5a"
     ],
-    "posterUrl": "https://archive.org/services/img/TheNakedWitch",
-    "streamUrl": "https://archive.org/download/TheNakedWitch/TheNakedWitch1964FullMovieFilmHorror.mp4",
-    "embedUrl": null,
-    "watchUrl": "https://archive.org/details/TheNakedWitch",
-    "downloadUrl": "https://archive.org/download/TheNakedWitch/TheNakedWitch1964FullMovieFilmHorror.mp4",
+    "posterUrl": "https://i.ytimg.com/vi/hK85SAMV1u8/hqdefault.jpg",
+    "streamUrl": null,
+    "embedUrl": "https://www.youtube.com/embed/hK85SAMV1u8",
+    "watchUrl": "https://www.youtube.com/watch?v=hK85SAMV1u8",
+    "downloadUrl": null,
     "featured": false,
-    "popularity": 689400,
-    "source": "Internet Archive · public domain · direct play"
+    "source": "Mahar official YouTube · embed verified via oEmbed 2027-01-01 · Myanmar play-test still needed per title"
   },
   {
-    "id": "archive-TheStranger_0",
-    "title": "The Stranger",
+    "id": "yt-6dGRx6dR0L8",
+    "title": "မြန်မာဇာတ်ကား - ဧရာဝတီကမခင်နှင်းဆီ - နေထူးနိုင်၊ မိုးပြည့်ပြည့်မောင်",
     "type": "movie",
-    "year": 1946,
+    "year": null,
     "rating": null,
     "duration": null,
     "genres": [
-      "Classics",
-      "International"
+      "Myanmar",
+      "SEA",
+      "Asia",
+      "Drama"
     ],
-    "synopsis": "Public-domain feature film from Internet Archive.",
+    "synopsis": "Official full movie on Mahar YouTube — plays in-app via official embed.",
     "poster": [
       "#1c1c22",
       "#9fb4a4"
     ],
-    "posterUrl": "https://archive.org/services/img/TheStranger_0",
-    "streamUrl": "https://archive.org/download/TheStranger_0/The_Stranger.mp4",
-    "embedUrl": null,
-    "watchUrl": "https://archive.org/details/TheStranger_0",
-    "downloadUrl": "https://archive.org/download/TheStranger_0/The_Stranger.mp4",
+    "posterUrl": "https://i.ytimg.com/vi/6dGRx6dR0L8/hqdefault.jpg",
+    "streamUrl": null,
+    "embedUrl": "https://www.youtube.com/embed/6dGRx6dR0L8",
+    "watchUrl": "https://www.youtube.com/watch?v=6dGRx6dR0L8",
+    "downloadUrl": null,
     "featured": false,
-    "popularity": 670917,
-    "source": "Internet Archive · public domain · direct play"
+    "source": "Mahar official YouTube · embed verified via oEmbed 2027-01-01 · Myanmar play-test still needed per title"
+  },
+  {
+    "id": "yt-kUvIvVz8bNc",
+    "title": "မြန်မာဇာတ်ကား- တောသားလည်းအသည်းနဲ့ပါ - နေထူးနိုင် ၊ မြသင်းခြယ် ၊ ဗီဗာဟိန်း - Myanmar Movie",
+    "type": "movie",
+    "year": null,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Myanmar",
+      "SEA",
+      "Asia",
+      "Drama"
+    ],
+    "synopsis": "Official full movie on Mahar YouTube — plays in-app via official embed.",
+    "poster": [
+      "#152e35",
+      "#d69e63"
+    ],
+    "posterUrl": "https://i.ytimg.com/vi/kUvIvVz8bNc/hqdefault.jpg",
+    "streamUrl": null,
+    "embedUrl": "https://www.youtube.com/embed/kUvIvVz8bNc",
+    "watchUrl": "https://www.youtube.com/watch?v=kUvIvVz8bNc",
+    "downloadUrl": null,
+    "featured": false,
+    "source": "Mahar official YouTube · embed verified via oEmbed 2027-01-01 · Myanmar play-test still needed per title"
+  },
+  {
+    "id": "yt-mk6MtPaTG2s",
+    "title": "မြန်မာဇာတ်ကား - ကောင်မလေးနဲ့ဖုန်းပြောနိုင်ပါသည် - အောင်ရဲလင်း၊ ကျော်ကျော်၊ ဝတ်မှုံရွှေရည်",
+    "type": "movie",
+    "year": null,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Myanmar",
+      "SEA",
+      "Asia",
+      "Comedy"
+    ],
+    "synopsis": "Official full movie on Mahar YouTube — plays in-app via official embed.",
+    "poster": [
+      "#3a2e22",
+      "#e0b36a"
+    ],
+    "posterUrl": "https://i.ytimg.com/vi/mk6MtPaTG2s/hqdefault.jpg",
+    "streamUrl": null,
+    "embedUrl": "https://www.youtube.com/embed/mk6MtPaTG2s",
+    "watchUrl": "https://www.youtube.com/watch?v=mk6MtPaTG2s",
+    "downloadUrl": null,
+    "featured": false,
+    "source": "Mahar official YouTube · embed verified via oEmbed 2027-01-01 · Myanmar play-test still needed per title"
+  },
+  {
+    "id": "yt-xr7RxyuQRaA",
+    "title": "မြန်မာဇာတ်ကား - ငြမ်း - မြင့်မြတ် ၊ မေသက်ခိုင် ၊ အေသင်ချိုဆွေ - Myanmar Movie - Love - Drama",
+    "type": "movie",
+    "year": null,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Myanmar",
+      "SEA",
+      "Asia",
+      "Drama"
+    ],
+    "synopsis": "Official full movie on Mahar YouTube — plays in-app via official embed.",
+    "poster": [
+      "#25323e",
+      "#a55c50"
+    ],
+    "posterUrl": "https://i.ytimg.com/vi/xr7RxyuQRaA/hqdefault.jpg",
+    "streamUrl": null,
+    "embedUrl": "https://www.youtube.com/embed/xr7RxyuQRaA",
+    "watchUrl": "https://www.youtube.com/watch?v=xr7RxyuQRaA",
+    "downloadUrl": null,
+    "featured": false,
+    "source": "Mahar official YouTube · embed verified via oEmbed 2027-01-01 · Myanmar play-test still needed per title"
+  },
+  {
+    "id": "yt-pQAQQNQ4n3g",
+    "title": "အဖြူရောင်သက္ကရာဇ် EP-1 (FULL EP) | Forever Group #အဖြူရောင်သက္ကရာဇ် #ForeverGroup #MRTV4",
+    "type": "series",
+    "year": 2023,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Myanmar",
+      "SEA",
+      "Asia",
+      "Drama"
+    ],
+    "synopsis": "Official full episode on Pyone Play YouTube — plays in-app via official embed.",
+    "poster": [
+      "#2e4423",
+      "#e8c96a"
+    ],
+    "posterUrl": "https://i.ytimg.com/vi/pQAQQNQ4n3g/hqdefault.jpg",
+    "streamUrl": null,
+    "embedUrl": "https://www.youtube.com/embed/pQAQQNQ4n3g",
+    "watchUrl": "https://www.youtube.com/watch?v=pQAQQNQ4n3g",
+    "downloadUrl": null,
+    "featured": false,
+    "source": "Pyone Play official YouTube · embed verified via oEmbed 2027-01-01 · Myanmar play-test still needed per title"
+  },
+  {
+    "id": "yt-legj8TovcRI",
+    "title": "Two Mothers | 뻐꾸기 둥지 EP.1 [SUB : ENG,CHN / 2014.06.16]",
+    "type": "series",
+    "year": 2014,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Korean",
+      "Asia",
+      "Drama"
+    ],
+    "synopsis": "Official full episode on KBS World TV YouTube — plays in-app via official embed.",
+    "poster": [
+      "#33261e",
+      "#c98a5a"
+    ],
+    "posterUrl": "https://i.ytimg.com/vi/legj8TovcRI/hqdefault.jpg",
+    "streamUrl": null,
+    "embedUrl": "https://www.youtube.com/embed/legj8TovcRI",
+    "watchUrl": "https://www.youtube.com/watch?v=legj8TovcRI",
+    "downloadUrl": null,
+    "featured": false,
+    "source": "KBS WORLD TV official YouTube · embed verified via oEmbed 2027-01-01 · Myanmar play-test still needed per title"
+  },
+  {
+    "id": "yt-QSVPvjnNzfQ",
+    "title": "Ruby Ring | 루비반지 EP.1 [SUB : ENG,CHN / 2014.03.24]",
+    "type": "series",
+    "year": 2014,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Korean",
+      "Asia",
+      "Drama"
+    ],
+    "synopsis": "Official full episode on KBS World TV YouTube — plays in-app via official embed.",
+    "poster": [
+      "#1c1c22",
+      "#9fb4a4"
+    ],
+    "posterUrl": "https://i.ytimg.com/vi/QSVPvjnNzfQ/hqdefault.jpg",
+    "streamUrl": null,
+    "embedUrl": "https://www.youtube.com/embed/QSVPvjnNzfQ",
+    "watchUrl": "https://www.youtube.com/watch?v=QSVPvjnNzfQ",
+    "downloadUrl": null,
+    "featured": false,
+    "source": "KBS WORLD TV official YouTube · embed verified via oEmbed 2027-01-01 · Myanmar play-test still needed per title"
+  },
+  {
+    "id": "yt-gEKDkNp_Ivo",
+    "title": "Sunny Again Tomorrow Ep.1 [SUB : ENG,CHN,IND]",
+    "type": "series",
+    "year": 2018,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Korean",
+      "Asia",
+      "Drama",
+      "Romance"
+    ],
+    "synopsis": "Official full episode on KBS World TV YouTube — plays in-app via official embed.",
+    "poster": [
+      "#152e35",
+      "#d69e63"
+    ],
+    "posterUrl": "https://i.ytimg.com/vi/gEKDkNp_Ivo/hqdefault.jpg",
+    "streamUrl": null,
+    "embedUrl": "https://www.youtube.com/embed/gEKDkNp_Ivo",
+    "watchUrl": "https://www.youtube.com/watch?v=gEKDkNp_Ivo",
+    "downloadUrl": null,
+    "featured": false,
+    "source": "KBS WORLD TV official YouTube · embed verified via oEmbed 2027-01-01 · Myanmar play-test still needed per title"
+  },
+  {
+    "id": "yt-j-2FwC0UbDY",
+    "title": "Angel's Revenge | 천상여자 EP.1 [SUB : ENG,CHN / 2014.01.20]",
+    "type": "series",
+    "year": 2014,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Korean",
+      "Asia",
+      "Drama"
+    ],
+    "synopsis": "Official full episode on KBS World TV YouTube — plays in-app via official embed.",
+    "poster": [
+      "#3a2e22",
+      "#e0b36a"
+    ],
+    "posterUrl": "https://i.ytimg.com/vi/j-2FwC0UbDY/hqdefault.jpg",
+    "streamUrl": null,
+    "embedUrl": "https://www.youtube.com/embed/j-2FwC0UbDY",
+    "watchUrl": "https://www.youtube.com/watch?v=j-2FwC0UbDY",
+    "downloadUrl": null,
+    "featured": false,
+    "source": "KBS WORLD TV official YouTube · embed verified via oEmbed 2027-01-01 · Myanmar play-test still needed per title"
+  },
+  {
+    "id": "yt-HzCbocltbc4",
+    "title": "It’s My Life | 비켜라 운명아 - Ep.1 [SUB : ENG,CHN,IND / 2018.11.12]",
+    "type": "series",
+    "year": 2018,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Korean",
+      "Asia",
+      "Drama",
+      "Romance"
+    ],
+    "synopsis": "Official full episode on KBS World TV YouTube — plays in-app via official embed.",
+    "poster": [
+      "#25323e",
+      "#a55c50"
+    ],
+    "posterUrl": "https://i.ytimg.com/vi/HzCbocltbc4/hqdefault.jpg",
+    "streamUrl": null,
+    "embedUrl": "https://www.youtube.com/embed/HzCbocltbc4",
+    "watchUrl": "https://www.youtube.com/watch?v=HzCbocltbc4",
+    "downloadUrl": null,
+    "featured": false,
+    "source": "KBS WORLD TV official YouTube · embed verified via oEmbed 2027-01-01 · Myanmar play-test still needed per title"
+  },
+  {
+    "id": "yt-8wUJJ79xvjc",
+    "title": "Big Man | 빅맨 - EP 1 [SUB : ENG, CHN, MLY, VIE, IND]",
+    "type": "series",
+    "year": 2014,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Korean",
+      "Asia",
+      "Drama"
+    ],
+    "synopsis": "Official full episode on KBS World TV YouTube — plays in-app via official embed.",
+    "poster": [
+      "#2e4423",
+      "#e8c96a"
+    ],
+    "posterUrl": "https://i.ytimg.com/vi/8wUJJ79xvjc/hqdefault.jpg",
+    "streamUrl": null,
+    "embedUrl": "https://www.youtube.com/embed/8wUJJ79xvjc",
+    "watchUrl": "https://www.youtube.com/watch?v=8wUJJ79xvjc",
+    "downloadUrl": null,
+    "featured": false,
+    "source": "KBS WORLD TV official YouTube · embed verified via oEmbed 2027-01-01 · Myanmar play-test still needed per title"
+  },
+  {
+    "id": "yt-yDS0CDgKlRQ",
+    "title": "A Certain Magical Index - Episode 01 (S1E01) [English Sub]",
+    "type": "series",
+    "year": 2008,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Anime",
+      "Asia",
+      "Action"
+    ],
+    "synopsis": "Official full episode on Muse Asia YouTube — plays in-app via official embed.",
+    "poster": [
+      "#33261e",
+      "#c98a5a"
+    ],
+    "posterUrl": "https://i.ytimg.com/vi/yDS0CDgKlRQ/hqdefault.jpg",
+    "streamUrl": null,
+    "embedUrl": "https://www.youtube.com/embed/yDS0CDgKlRQ",
+    "watchUrl": "https://www.youtube.com/watch?v=yDS0CDgKlRQ",
+    "downloadUrl": null,
+    "featured": false,
+    "source": "Muse Asia official YouTube · embed verified via oEmbed 2027-01-01 · Myanmar play-test still needed per title"
+  },
+  {
+    "id": "yt-KGbMdRhWFz4",
+    "title": "Cautious Hero: The Hero Is Overpowered but Overly Cautious - Episode 01 [English Sub]",
+    "type": "series",
+    "year": 2019,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Anime",
+      "Asia",
+      "Comedy"
+    ],
+    "synopsis": "Official full episode on Muse Asia YouTube — plays in-app via official embed.",
+    "poster": [
+      "#1c1c22",
+      "#9fb4a4"
+    ],
+    "posterUrl": "https://i.ytimg.com/vi/KGbMdRhWFz4/hqdefault.jpg",
+    "streamUrl": null,
+    "embedUrl": "https://www.youtube.com/embed/KGbMdRhWFz4",
+    "watchUrl": "https://www.youtube.com/watch?v=KGbMdRhWFz4",
+    "downloadUrl": null,
+    "featured": false,
+    "source": "Muse Asia official YouTube · embed verified via oEmbed 2027-01-01 · Myanmar play-test still needed per title"
+  },
+  {
+    "id": "yt-adsNeHmLllg",
+    "title": "ASSASSINATION CLASSROOM - Episode 01 [English Sub]",
+    "type": "series",
+    "year": 2015,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Anime",
+      "Asia",
+      "Action",
+      "Comedy"
+    ],
+    "synopsis": "Official full episode on Muse Asia YouTube — plays in-app via official embed.",
+    "poster": [
+      "#152e35",
+      "#d69e63"
+    ],
+    "posterUrl": "https://i.ytimg.com/vi/adsNeHmLllg/hqdefault.jpg",
+    "streamUrl": null,
+    "embedUrl": "https://www.youtube.com/embed/adsNeHmLllg",
+    "watchUrl": "https://www.youtube.com/watch?v=adsNeHmLllg",
+    "downloadUrl": null,
+    "featured": false,
+    "source": "Muse Asia official YouTube · embed verified via oEmbed 2027-01-01 · Myanmar play-test still needed per title"
+  },
+  {
+    "id": "yt-OvJoNNNqjO8",
+    "title": "Magical Warfare - Episode 01 [English Sub]",
+    "type": "series",
+    "year": 2014,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Anime",
+      "Asia",
+      "Action"
+    ],
+    "synopsis": "Official full episode on Muse Asia YouTube — plays in-app via official embed.",
+    "poster": [
+      "#3a2e22",
+      "#e0b36a"
+    ],
+    "posterUrl": "https://i.ytimg.com/vi/OvJoNNNqjO8/hqdefault.jpg",
+    "streamUrl": null,
+    "embedUrl": "https://www.youtube.com/embed/OvJoNNNqjO8",
+    "watchUrl": "https://www.youtube.com/watch?v=OvJoNNNqjO8",
+    "downloadUrl": null,
+    "featured": false,
+    "source": "Muse Asia official YouTube · embed verified via oEmbed 2027-01-01 · Myanmar play-test still needed per title"
+  },
+  {
+    "id": "pee-mak",
+    "title": "Pee Mak",
+    "type": "movie",
+    "year": 2013,
+    "rating": 7.2,
+    "duration": null,
+    "genres": [
+      "SEA",
+      "Asia",
+      "Comedy",
+      "Horror"
+    ],
+    "synopsis": "Thai horror-comedy — watch on Viu, listed for users in Myanmar with Burmese subtitles.",
+    "poster": [
+      "#3a2e22",
+      "#e0b36a"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": "https://www.viu.com/",
+    "downloadUrl": null,
+    "featured": false,
+    "source": "Viu · Myanmar · Burmese subtitles"
+  },
+  {
+    "id": "im-fine-thank-you-love-you",
+    "title": "I'm Fine Thank You Love You",
+    "type": "movie",
+    "year": 2014,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "SEA",
+      "Asia",
+      "Romance"
+    ],
+    "synopsis": "Thai rom-com — watch on Viu, listed for users in Myanmar.",
+    "poster": [
+      "#3a2e22",
+      "#e0b36a"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": "https://www.viu.com/",
+    "downloadUrl": null,
+    "featured": false,
+    "source": "Viu · Myanmar"
+  },
+  {
+    "id": "atm-er-rak-error",
+    "title": "ATM: Er Rak Error",
+    "type": "movie",
+    "year": 2012,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "SEA",
+      "Asia",
+      "Comedy"
+    ],
+    "synopsis": "Thai comedy — watch on Viu, listed for users in Myanmar.",
+    "poster": [
+      "#3a2e22",
+      "#e0b36a"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": "https://www.viu.com/",
+    "downloadUrl": null,
+    "featured": false,
+    "source": "Viu · Myanmar"
+  },
+  {
+    "id": "the-story-of-my-beloved",
+    "title": "The Story of My Beloved",
+    "type": "series",
+    "year": 2025,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "SEA",
+      "Asia",
+      "Myanmar"
+    ],
+    "synopsis": "Myanmar series on Pyone Play / MRTV-4, free.",
+    "poster": [
+      "#3a2e22",
+      "#e0b36a"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": "https://www.pyoneplay.com/",
+    "downloadUrl": null,
+    "featured": false,
+    "source": "Pyone Play · free · Myanmar"
+  },
+  {
+    "id": "memories-of-summer",
+    "title": "Memories of Summer",
+    "type": "series",
+    "year": null,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "SEA",
+      "Asia",
+      "Myanmar"
+    ],
+    "synopsis": "Myanmar title on Viu Myanmar.",
+    "poster": [
+      "#3a2e22",
+      "#e0b36a"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": "https://www.viu.com/",
+    "downloadUrl": null,
+    "featured": false,
+    "source": "Viu · Myanmar"
+  },
+  {
+    "id": "the-matches",
+    "title": "The Matches",
+    "type": "series",
+    "year": null,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "SEA",
+      "Asia",
+      "Myanmar"
+    ],
+    "synopsis": "Myanmar title on Viu Myanmar.",
+    "poster": [
+      "#3a2e22",
+      "#e0b36a"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": "https://www.viu.com/",
+    "downloadUrl": null,
+    "featured": false,
+    "source": "Viu · Myanmar"
   }
 ]

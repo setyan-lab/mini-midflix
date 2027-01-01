@@ -184,7 +184,7 @@ const score = (title) => el('span', 'score', title.rating == null ? 'Unrated' : 
 const myaTracks = (item) => Array.isArray(item.subtitles) ? item.subtitles.filter((track) =>
   track?.lang === 'mya' && typeof track.checkedAt === 'string' && Number.isFinite(Date.parse(track.checkedAt))) : [];
 const hasMyaCC = (item) => myaTracks(item).length > 0;
-const myaBadge = () => el('span', 'cc-badge', 'MYA CC');
+const myaBadge = () => el('span', 'cc-badge', 'mmsub');
 
 function renderHero() {
   hero.hidden = !picks.length;
@@ -312,12 +312,11 @@ function discoveryRails() {
   const popular = titles.filter(({ popularity }) => Number.isInteger(popularity) && popularity > 0);
   const rated = titles.filter(({ rating }) => Number.isFinite(rating));
   const rails = [
-    collection('Trending', trending.length ? 'RECENT TREND SCORES' : 'NEWEST RELEASES · NO TREND DATA',
-      trending.length ? byNumber(trending, 'trend') : [...titles].sort((a, b) => (b.year ?? 0) - (a.year ?? 0))),
-    collection('Popular', popular.length ? 'MOST VIEWS OR SAVES' : 'CATALOG PICKS · NO POPULARITY DATA',
-      popular.length ? byNumber(popular, 'popularity') : picks.length ? picks : titles.slice(0, 6)),
+    collection('Trending', trending.length ? 'ONGOING · BY CATALOG WEIGHT' : 'NEWEST RELEASES',
+      (trending.length ? byNumber(trending, 'trend') : [...titles].sort((a, b) => (b.year ?? 0) - (a.year ?? 0))).slice(0, 24)),
+    collection('Popular', 'CATALOG PICKS', (picks.length ? picks : titles.slice(0, 6)).slice(0, 24)),
   ];
-  if (rated.length) rails.push(collection('Top Rated', 'HIGHEST CATALOG RATINGS', byNumber(rated, 'rating'), { ranked: true }));
+  if (rated.length) rails.push(collection('Top Rated', 'HIGHEST CATALOG RATINGS', byNumber(rated, 'rating').slice(0, 24), { ranked: true }));
   return rails;
 }
 
@@ -326,7 +325,7 @@ function genreRails() {
     const matches = titles.filter((title) => title.genres.includes(genre));
     if (!matches.length) return [];
     matches.sort((a, b) => (b.rating ?? -1) - (a.rating ?? -1));
-    const section = collection(genre, 'BY GENRE', matches);
+    const section = collection(genre, 'BY GENRE', matches.slice(0, 24));
     section.dataset.genre = genre;
     const seeAll = button('See all', 'secondary', () => {
       selectGenre(genre);
@@ -368,11 +367,11 @@ function updateView() {
     const results = titles.filter((title) => (!selectedType || (selectedType === 'library' ? title.id.startsWith('jellyfin-') : title.type === selectedType))
       && (!selectedGenre || title.genres.includes(selectedGenre))
       && (!myaOnly || hasMyaCC(title))
-      && (!query || `${title.title} ${title.synopsis} ${title.genres.join(' ')}`.toLowerCase().includes(query)));
+      && (!query || `${title.title} ${title.synopsis} ${title.genres.join(' ')} ${title.year ?? ''}`.toLowerCase().includes(query)));
     const count = `${results.length} ${results.length === 1 ? 'TITLE' : 'TITLES'}`;
     get('result-status').textContent = `${count.toLowerCase()} found`;
     if (results.length) {
-      const label = query ? 'Search results' : selectedGenre || ({ movie: 'Movies', series: 'Series', live: 'Live', platform: 'Free Platforms', library: 'My Library' }[selectedType] ?? 'MYA CC titles');
+      const label = query ? 'Search results' : selectedGenre || ({ movie: 'Movies', series: 'Series', live: 'Live', platform: 'Free Platforms', library: 'My Library' }[selectedType] ?? 'mmsub titles');
       content.replaceChildren(collection(label, count, results, { grid: true }));
     } else {
       const empty = el('section', 'empty');
@@ -400,8 +399,8 @@ function updateView() {
   sections.push(...discoveryRails());
   const movies = titles.filter(({ type }) => type === 'movie');
   const series = titles.filter(({ type }) => type === 'series');
-  if (movies.length) sections.push(collection('Movies', '01 / THE BIG SCREEN', movies));
-  if (series.length) sections.push(collection('Series', '02 / EPISODIC', series));
+  if (movies.length) sections.push(collection('Movies', '01 / THE BIG SCREEN', movies.slice(0, 24)));
+  if (series.length) sections.push(collection('Series', '02 / EPISODIC', series.slice(0, 24)));
   sections.push(...genreRails());
   content.replaceChildren(...sections);
 }
@@ -532,10 +531,10 @@ function showPlayer(container, item, url, label, streamError) {
     const track = el('track');
     track.kind = 'subtitles';
     track.srclang = 'my';
-    track.label = 'MYA CC';
+    track.label = 'mmsub';
     track.default = true;
     track.addEventListener('error', () => {
-      if (!video.error) status.textContent = 'MYA CC subtitles could not be loaded.';
+      if (!video.error) status.textContent = 'mmsub subtitles could not be loaded.';
     });
     track.src = subtitles.href;
     video.append(track);
@@ -559,7 +558,7 @@ function renderEpisodes(title, player, streamError) {
   const episodes = Array.isArray(title.episodes) ? title.episodes.filter((entry) =>
     Number.isInteger(entry?.season) && entry.season >= 0 && Number.isInteger(entry.episode) && entry.episode > 0) : [];
   if (!episodes.length) {
-    section.append(el('p', 'detail-note', 'No episodes are listed in this catalog.'));
+    section.append(el('p', 'detail-note', title.id.startsWith('jellyfin-') ? 'No episodes found in your library for this series.' : 'Discovery entry — watch on the platform listed below.'));
     return section;
   }
 
