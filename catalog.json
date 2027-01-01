@@ -513,7 +513,10 @@
     "duration": null,
     "genres": [
       "Korean Drama",
-      "Legal"
+      "Legal",
+      "Asia",
+      "Korean",
+      "Ongoing"
     ],
     "synopsis": "Ongoing Korean legal drama — watch on Viu with Burmese subtitles, free episodes with ads.",
     "poster": [
@@ -525,7 +528,13 @@
     "watchUrl": "https://www.viu.com/",
     "downloadUrl": null,
     "featured": true,
-    "source": "Viu · free with ads / Premium · Burmese subtitles"
+    "source": "Viu · free with ads / Premium · Burmese subtitles",
+    "platform": "Viu",
+    "nextEpisodeDate": "2027-01-02",
+    "episodeSchedule": "Ep13 2027-01-01, Ep14 2027-01-02, Ep15 2027-01-08, Ep16 finale 2027-01-09 (Fri-Sat 21:50 KST)",
+    "burmeseSub": "yes-platform",
+    "checkedAt": "2027-01-01",
+    "confidence": "high"
   },
   {
     "id": "hometown-amor",
@@ -537,7 +546,10 @@
     "genres": [
       "Korean Drama",
       "Romance",
-      "Comedy"
+      "Comedy",
+      "Asia",
+      "Korean",
+      "Ongoing"
     ],
     "synopsis": "New Korean rom-com starting 4 Jan 2027 — watch on Viu with Burmese subtitles.",
     "poster": [
@@ -549,7 +561,13 @@
     "watchUrl": "https://www.viu.com/",
     "downloadUrl": null,
     "featured": false,
-    "source": "Viu · from 4 Jan 2027 · Burmese subtitles"
+    "source": "Viu · from 4 Jan 2027 · Burmese subtitles",
+    "platform": "Viu",
+    "nextEpisodeDate": "2027-01-04",
+    "episodeSchedule": "Premiere 2027-01-04, Mon-Tue",
+    "burmeseSub": "yes-platform",
+    "checkedAt": "2027-01-01",
+    "confidence": "medium"
   },
   {
     "id": "tvmaze-5066",
@@ -7575,7 +7593,7 @@
   },
   {
     "id": "yt-WGfElmzA2G0",
-    "title": "#မြန်မာဇာတ်ကား - ကြယ်ကလေးရဲ့နှင်တံ - ပြေတီဦး၊ နန္ဒာလှိုင်၊ ခင်လေးနွယ် - #myanmarmovies #pyaytioo",
+    "title": "ကြယ်ကလေးရဲ့နှင်တံ",
     "type": "movie",
     "year": null,
     "rating": null,
@@ -7586,7 +7604,7 @@
       "Asia",
       "Drama"
     ],
-    "synopsis": "Official full movie on Mahar YouTube — plays in-app via official embed.",
+    "synopsis": "Official full movie on Mahar YouTube — plays in-app via official embed. Original YouTube title: #မြန်မာဇာတ်ကား - ကြယ်ကလေးရဲ့နှင်တံ - ပြေတီဦး၊ နန္ဒာလှိုင်၊ ခင်လေးနွယ် - #myanmarmovies #pyaytioo",
     "poster": [
       "#2e4423",
       "#e8c96a"
@@ -7597,11 +7615,12 @@
     "watchUrl": "https://www.youtube.com/watch?v=WGfElmzA2G0",
     "downloadUrl": null,
     "featured": false,
-    "source": "Mahar official YouTube · embed verified via oEmbed 2027-01-01 · Myanmar play-test still needed per title"
+    "source": "Mahar official YouTube · embed verified via oEmbed 2027-01-01 · Myanmar play-test still needed per title",
+    "originalTitle": "#မြန်မာဇာတ်ကား - ကြယ်ကလေးရဲ့နှင်တံ - ပြေတီဦး၊ နန္ဒာလှိုင်၊ ခင်လေးနွယ် - #myanmarmovies #pyaytioo"
   },
   {
     "id": "yt-hK85SAMV1u8",
-    "title": "မြန်မာဇာတ်ကား - သိနေတယ်နော် - အောင်ရဲလင်း ၊ ရဲအောင် ၊ သက်မွန်မြင့် - Myanmar Movie - Love - Funny",
+    "title": "သိနေတယ်နော်",
     "type": "movie",
     "year": null,
     "rating": null,
@@ -7612,7 +7631,7 @@
       "Asia",
       "Drama"
     ],
-    "synopsis": "Official full movie on Mahar YouTube — plays in-app via official embed.",
+    "synopsis": "Official full movie on Mahar YouTube — plays in-app via official embed. Original YouTube title: မြန်မာဇာတ်ကား - သိနေတယ်နော် - အောင်ရဲလင်း ၊ ရဲအောင် ၊ သက်မွန်မြင့် - Myanmar Movie - Love - Funny",
     "poster": [
       "#33261e",
       "#c98a5a"
@@ -7623,11 +7642,12 @@
     "watchUrl": "https://www.youtube.com/watch?v=hK85SAMV1u8",
     "downloadUrl": null,
     "featured": false,
-    "source": "Mahar official YouTube · embed verified via oEmbed 2027-01-01 · Myanmar play-test still needed per title"
+    "source": "Mahar official YouTube · embed verified via oEmbed 2027-01-01 · Myanmar play-test still needed per title",
+    "originalTitle": "မြန်မာဇာတ်ကား - သိနေတယ်နော် - အောင်ရဲလင်း ၊ ရဲအောင် ၊ သက်မွန်မြင့် - Myanmar Movie - Love - Funny"
   },
   {
     "id": "yt-6dGRx6dR0L8",
-    "title": "မြန်မာဇာတ်ကား - ဧရာဝတီကမခင်နှင်းဆီ - နေထူးနိုင်၊ မိုးပြည့်ပြည့်မောင်",
+    "title": "ဧရာဝတီကမခင်နှင်းဆီ",
     "type": "movie",
     "year": null,
     "rating": null,
@@ -7638,7 +7658,7 @@
       "Asia",
       "Drama"
     ],
-    "synopsis": "Official full movie on Mahar YouTube — plays in-app via official embed.",
+    "synopsis": "Official full movie on Mahar YouTube — plays in-app via official embed. Original YouTube title: မြန်မာဇာတ်ကား - ဧရာဝတီကမခင်နှင်းဆီ - နေထူးနိုင်၊ မိုးပြည့်ပြည့်မောင်",
     "poster": [
       "#1c1c22",
       "#9fb4a4"
@@ -7649,11 +7669,12 @@
     "watchUrl": "https://www.youtube.com/watch?v=6dGRx6dR0L8",
     "downloadUrl": null,
     "featured": false,
-    "source": "Mahar official YouTube · embed verified via oEmbed 2027-01-01 · Myanmar play-test still needed per title"
+    "source": "Mahar official YouTube · embed verified via oEmbed 2027-01-01 · Myanmar play-test still needed per title",
+    "originalTitle": "မြန်မာဇာတ်ကား - ဧရာဝတီကမခင်နှင်းဆီ - နေထူးနိုင်၊ မိုးပြည့်ပြည့်မောင်"
   },
   {
     "id": "yt-kUvIvVz8bNc",
-    "title": "မြန်မာဇာတ်ကား- တောသားလည်းအသည်းနဲ့ပါ - နေထူးနိုင် ၊ မြသင်းခြယ် ၊ ဗီဗာဟိန်း - Myanmar Movie",
+    "title": "တောသားလည်းအသည်းနဲ့ပါ",
     "type": "movie",
     "year": null,
     "rating": null,
@@ -7664,7 +7685,7 @@
       "Asia",
       "Drama"
     ],
-    "synopsis": "Official full movie on Mahar YouTube — plays in-app via official embed.",
+    "synopsis": "Official full movie on Mahar YouTube — plays in-app via official embed. Original YouTube title: မြန်မာဇာတ်ကား- တောသားလည်းအသည်းနဲ့ပါ - နေထူးနိုင် ၊ မြသင်းခြယ် ၊ ဗီဗာဟိန်း - Myanmar Movie",
     "poster": [
       "#152e35",
       "#d69e63"
@@ -7675,11 +7696,12 @@
     "watchUrl": "https://www.youtube.com/watch?v=kUvIvVz8bNc",
     "downloadUrl": null,
     "featured": false,
-    "source": "Mahar official YouTube · embed verified via oEmbed 2027-01-01 · Myanmar play-test still needed per title"
+    "source": "Mahar official YouTube · embed verified via oEmbed 2027-01-01 · Myanmar play-test still needed per title",
+    "originalTitle": "မြန်မာဇာတ်ကား- တောသားလည်းအသည်းနဲ့ပါ - နေထူးနိုင် ၊ မြသင်းခြယ် ၊ ဗီဗာဟိန်း - Myanmar Movie"
   },
   {
     "id": "yt-mk6MtPaTG2s",
-    "title": "မြန်မာဇာတ်ကား - ကောင်မလေးနဲ့ဖုန်းပြောနိုင်ပါသည် - အောင်ရဲလင်း၊ ကျော်ကျော်၊ ဝတ်မှုံရွှေရည်",
+    "title": "ကောင်မလေးနဲ့ဖုန်းပြောနိုင်ပါသည်",
     "type": "movie",
     "year": null,
     "rating": null,
@@ -7690,7 +7712,7 @@
       "Asia",
       "Comedy"
     ],
-    "synopsis": "Official full movie on Mahar YouTube — plays in-app via official embed.",
+    "synopsis": "Official full movie on Mahar YouTube — plays in-app via official embed. Original YouTube title: မြန်မာဇာတ်ကား - ကောင်မလေးနဲ့ဖုန်းပြောနိုင်ပါသည် - အောင်ရဲလင်း၊ ကျော်ကျော်၊ ဝတ်မှုံရွှေရည်",
     "poster": [
       "#3a2e22",
       "#e0b36a"
@@ -7701,11 +7723,12 @@
     "watchUrl": "https://www.youtube.com/watch?v=mk6MtPaTG2s",
     "downloadUrl": null,
     "featured": false,
-    "source": "Mahar official YouTube · embed verified via oEmbed 2027-01-01 · Myanmar play-test still needed per title"
+    "source": "Mahar official YouTube · embed verified via oEmbed 2027-01-01 · Myanmar play-test still needed per title",
+    "originalTitle": "မြန်မာဇာတ်ကား - ကောင်မလေးနဲ့ဖုန်းပြောနိုင်ပါသည် - အောင်ရဲလင်း၊ ကျော်ကျော်၊ ဝတ်မှုံရွှေရည်"
   },
   {
     "id": "yt-xr7RxyuQRaA",
-    "title": "မြန်မာဇာတ်ကား - ငြမ်း - မြင့်မြတ် ၊ မေသက်ခိုင် ၊ အေသင်ချိုဆွေ - Myanmar Movie - Love - Drama",
+    "title": "ငြမ်း",
     "type": "movie",
     "year": null,
     "rating": null,
@@ -7716,7 +7739,7 @@
       "Asia",
       "Drama"
     ],
-    "synopsis": "Official full movie on Mahar YouTube — plays in-app via official embed.",
+    "synopsis": "Official full movie on Mahar YouTube — plays in-app via official embed. Original YouTube title: မြန်မာဇာတ်ကား - ငြမ်း - မြင့်မြတ် ၊ မေသက်ခိုင် ၊ အေသင်ချိုဆွေ - Myanmar Movie - Love - Drama",
     "poster": [
       "#25323e",
       "#a55c50"
@@ -7727,11 +7750,12 @@
     "watchUrl": "https://www.youtube.com/watch?v=xr7RxyuQRaA",
     "downloadUrl": null,
     "featured": false,
-    "source": "Mahar official YouTube · embed verified via oEmbed 2027-01-01 · Myanmar play-test still needed per title"
+    "source": "Mahar official YouTube · embed verified via oEmbed 2027-01-01 · Myanmar play-test still needed per title",
+    "originalTitle": "မြန်မာဇာတ်ကား - ငြမ်း - မြင့်မြတ် ၊ မေသက်ခိုင် ၊ အေသင်ချိုဆွေ - Myanmar Movie - Love - Drama"
   },
   {
     "id": "yt-pQAQQNQ4n3g",
-    "title": "အဖြူရောင်သက္ကရာဇ် EP-1 (FULL EP) | Forever Group #အဖြူရောင်သက္ကရာဇ် #ForeverGroup #MRTV4",
+    "title": "အဖြူရောင်သက္ကရာဇ် EP-1",
     "type": "series",
     "year": 2023,
     "rating": null,
@@ -7742,7 +7766,7 @@
       "Asia",
       "Drama"
     ],
-    "synopsis": "Official full episode on Pyone Play YouTube — plays in-app via official embed.",
+    "synopsis": "Official full episode on Pyone Play YouTube — plays in-app via official embed. Original YouTube title: အဖြူရောင်သက္ကရာဇ် EP-1 (FULL EP) | Forever Group #အဖြူရောင်သက္ကရာဇ် #ForeverGroup #MRTV4",
     "poster": [
       "#2e4423",
       "#e8c96a"
@@ -7753,7 +7777,8 @@
     "watchUrl": "https://www.youtube.com/watch?v=pQAQQNQ4n3g",
     "downloadUrl": null,
     "featured": false,
-    "source": "Pyone Play official YouTube · embed verified via oEmbed 2027-01-01 · Myanmar play-test still needed per title"
+    "source": "Pyone Play official YouTube · embed verified via oEmbed 2027-01-01 · Myanmar play-test still needed per title",
+    "originalTitle": "အဖြူရောင်သက္ကရာဇ် EP-1 (FULL EP) | Forever Group #အဖြူရောင်သက္ကရာဇ် #ForeverGroup #MRTV4"
   },
   {
     "id": "yt-legj8TovcRI",
