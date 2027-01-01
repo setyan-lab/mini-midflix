@@ -618,7 +618,9 @@ function showDetail(title, trigger) {
   listStatus.setAttribute('role', 'status');
   actions.append(myListToggle(title, listStatus));
   body.append(el('p', 'eyebrow', `${typeName(title)} / ${title.genres.join(' · ')}`), heading, meta,
-    el('p', 'detail-synopsis', title.synopsis), actions, listStatus);
+    el('p', 'detail-synopsis', title.synopsis),
+    ...(title.synopsisMy ? [el('p', 'detail-synopsis', `mmsub: ${title.synopsisMy}`)] : []),
+    actions, listStatus);
   if (isJellyfin) body.append(el('p', 'detail-note', 'Jellyfin playback may require signing in.'));
   if (title.source) body.append(el('p', 'detail-note', title.source));
   const streamError = `This stream could not be played.${canOpenWatchLink ? ' Try the external watch link above.' : ''}`;
