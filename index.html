@@ -41,11 +41,22 @@
         <button type="button" data-type="series" aria-pressed="false">Series</button>
         <button type="button" data-type="live" aria-pressed="false">Live</button>
         <button type="button" data-type="platform" aria-pressed="false">Free Platforms</button>
+        <button type="button" data-type="library" aria-pressed="false">My Library</button>
       </div>
       <div id="genres" class="chips" role="group" aria-label="Genre"></div>
       <button id="mya-filter" class="chip" type="button" aria-pressed="false" hidden>MYA CC only</button>
     </nav>
 
+    <section id="library-panel" class="empty" hidden>
+      <h2>My Library — direct play</h2>
+      <p>Connect your own Jellyfin server (Dell via Tailscale HTTPS). Your password is used once to sign in and is never saved; the session token stays on this device only. Titles then play directly in this app.</p>
+      <p><label>Server URL <input id="jf-server" type="url" placeholder="https://your-dell.tailnet.ts.net" autocomplete="off"></label></p>
+      <p><label>Username <input id="jf-user" type="text" autocomplete="username"></label></p>
+      <p><label>Password <input id="jf-pass" type="password" autocomplete="current-password"></label></p>
+      <p><button id="jf-connect" class="primary" type="button">Connect &amp; load my titles</button>
+      <button id="jf-disconnect" class="secondary" type="button">Disconnect</button></p>
+      <p id="jf-status" role="status"></p>
+    </section>
     <div id="content">
       <div class="skeleton skeleton-hero"></div>
       <p class="sr-only" role="status">Loading catalog</p>

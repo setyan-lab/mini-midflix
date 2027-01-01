@@ -346,6 +346,7 @@ function updateView() {
   const live = selectedType === 'live';
   get('view-title').textContent = live ? 'Live' : 'Discover';
   liveView.hidden = true;
+  get('library-panel').hidden = selectedType !== 'library';
   content.hidden = false;
   myaFilter.hidden = live || !titles.some(hasMyaCC);
   get('demo-note').hidden = !usingDemo;
@@ -358,14 +359,14 @@ function updateView() {
   myaFilter.setAttribute('aria-pressed', String(myaOnly));
 
   if (filtering) {
-    const results = titles.filter((title) => (!selectedType || title.type === selectedType)
+    const results = titles.filter((title) => (!selectedType || (selectedType === 'library' ? title.id.startsWith('jellyfin-') : title.type === selectedType))
       && (!selectedGenre || title.genres.includes(selectedGenre))
       && (!myaOnly || hasMyaCC(title))
       && (!query || `${title.title} ${title.synopsis} ${title.genres.join(' ')}`.toLowerCase().includes(query)));
     const count = `${results.length} ${results.length === 1 ? 'TITLE' : 'TITLES'}`;
     get('result-status').textContent = `${count.toLowerCase()} found`;
     if (results.length) {
-      const label = query ? 'Search results' : selectedGenre || ({ movie: 'Movies', series: 'Series', live: 'Live', platform: 'Free Platforms' }[selectedType] ?? 'MYA CC titles');
+      const label = query ? 'Search results' : selectedGenre || ({ movie: 'Movies', series: 'Series', live: 'Live', platform: 'Free Platforms', library: 'My Library' }[selectedType] ?? 'MYA CC titles');
       content.replaceChildren(collection(label, count, results, { grid: true }));
     } else {
       const empty = el('section', 'empty');
@@ -768,7 +769,7 @@ async function loadCatalog() {
     if (!response.ok) throw new Error('Catalog unavailable');
     const data = await response.json();
     if (!Array.isArray(data) || !data.length) throw new Error('Invalid catalog');
-    titles = data;
+    titles = [...data, ...titles.filter((t) => t.id.startsWith('jellyfin-'))];
     picks = data.filter((title) => title.featured);
     if (!picks.length) picks = data.slice(0, 3);
     const names = [...new Set(data.flatMap((title) => title.genres ?? []))].sort();
@@ -798,3 +799,66 @@ get('retry').addEventListener('click', async () => {
   if (!usingDemo && selectedType !== 'live') search.focus({ preventScroll: true });
 });
 loadCatalog();
+
+// --- My Library: direct play from the user's own Jellyfin server ---
+const jfKey = 'mini-midflix.jellyfin.v1';
+function jfStatus(text) { get('jf-status').textContent = text; }
+async function jfLoad(server, token) {
+  const res = await fetch(`${server}/Items?Recursive=true&IncludeItemTypes=Movie,Episode&Fields=Overview,Genres,ProductionYear,RunTimeTicks,SeriesName,ParentIndexNumber,IndexNumber&SortBy=SortName`,
+    { headers: { 'X-Emby-Token': token } });
+  if (!res.ok) throw new Error(`Jellyfin returned ${res.status}`);
+  const items = (await res.json()).Items || [];
+  const posters = [['#152e35','#d69e63'],['#3a2e22','#e0b36a'],['#25323e','#a55c50'],['#2e4423','#e8c96a']];
+  const mine = [];
+  const seriesMap = new Map();
+  items.forEach((item, i) => {
+    const streamUrl = `${server}/Videos/${item.Id}/stream?static=true&api_key=${encodeURIComponent(token)}`;
+    if (item.Type === 'Movie') {
+      mine.push({ id: `jellyfin-${item.Id}`, title: item.Name, type: 'movie', year: item.ProductionYear ?? null,
+        rating: item.CommunityRating ?? null, duration: item.RunTimeTicks ? Math.round(item.RunTimeTicks / 600000000) : null,
+        genres: ['My Library', ...(item.Genres || [])], synopsis: item.Overview || 'From your Jellyfin library.',
+        poster: posters[i % posters.length], streamUrl, embedUrl: null, watchUrl: null, downloadUrl: null,
+        featured: false, source: 'My Library · direct play' });
+    } else if (item.Type === 'Episode' && item.SeriesName) {
+      if (!seriesMap.has(item.SeriesName)) {
+        const entry = { id: `jellyfin-series-${item.SeriesId || item.SeriesName}`, title: item.SeriesName, type: 'series',
+          year: item.ProductionYear ?? null, rating: null, duration: null, genres: ['My Library'],
+          synopsis: 'From your Jellyfin library.', poster: posters[i % posters.length], streamUrl: null,
+          embedUrl: null, watchUrl: null, downloadUrl: null, featured: false, source: 'My Library · direct play', episodes: [] };
+        seriesMap.set(item.SeriesName, entry); mine.push(entry);
+      }
+      seriesMap.get(item.SeriesName).episodes.push({ id: `jellyfin-${item.Id}`, season: item.ParentIndexNumber ?? 1,
+        episode: item.IndexNumber ?? 1, title: item.Name, duration: item.RunTimeTicks ? Math.round(item.RunTimeTicks / 600000000) : null, streamUrl });
+    }
+  });
+  titles = [...titles.filter((t) => !t.id.startsWith('jellyfin-')), ...mine];
+  jfStatus(mine.length ? `${mine.length} titles loaded — tap one to play directly here.` : 'Connected, but no movies or episodes found in your library yet.');
+  updateView();
+}
+get('jf-connect').addEventListener('click', async () => {
+  const server = get('jf-server').value.trim().replace(/\/$/, '');
+  const username = get('jf-user').value.trim();
+  const password = get('jf-pass').value;
+  if (!/^https:\/\//.test(server)) { jfStatus('Server URL must start with https:// (use Tailscale Serve on the Dell).'); return; }
+  jfStatus('Connecting…');
+  try {
+    const res = await fetch(`${server}/Users/AuthenticateByName`, { method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'X-Emby-Authorization': 'MediaBrowser Client="Mini Midflix", Device="Web", DeviceId="mini-midflix-web", Version="1"' },
+      body: JSON.stringify({ Username: username, Pw: password }) });
+    get('jf-pass').value = '';
+    if (!res.ok) throw new Error(`Sign-in failed (${res.status}). Check username and password.`);
+    const auth = await res.json();
+    localStorage.setItem(jfKey, JSON.stringify({ server, token: auth.AccessToken }));
+    await jfLoad(server, auth.AccessToken);
+  } catch (error) { get('jf-pass').value = ''; jfStatus(`Could not connect: ${error.message}`); }
+});
+get('jf-disconnect').addEventListener('click', () => {
+  localStorage.removeItem(jfKey);
+  titles = titles.filter((t) => !t.id.startsWith('jellyfin-'));
+  jfStatus('Disconnected. Token removed from this device.');
+  updateView();
+});
+try {
+  const saved = JSON.parse(localStorage.getItem(jfKey));
+  if (saved?.server && saved?.token) { get('jf-server').value = saved.server; jfLoad(saved.server, saved.token).catch(() => jfStatus('Saved Jellyfin session could not load — connect again.')); }
+} catch { /* no saved session */ }
