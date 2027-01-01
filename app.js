@@ -159,8 +159,8 @@ function button(text, className, action) {
 }
 
 function artwork(title, className = '') {
-  const index = titles.findIndex(({ id }) => id === title.id);
-  const art = el('div', `art art-${Math.max(0, index) % 6} ${className}`);
+  const index = [...title.id].reduce((sum, ch) => sum + ch.charCodeAt(0), 0);
+  const art = el('div', `art art-${index % 6} ${className}`);
   art.setAttribute('aria-hidden', 'true');
   art.style.setProperty('--ink', title.poster[0]);
   art.style.setProperty('--glow', title.poster[1]);
@@ -467,7 +467,7 @@ function progressEditor(title) {
   output.htmlFor = range.id;
   const row = el('div', 'progress-label');
   row.append(label, output);
-  const note = el('p', 'progress-note', 'Set manually. Playback is not tracked.');
+  const note = el('p', 'progress-note', 'Set manually, or play in-app to track automatically.');
   const status = el('p', 'progress-note');
   status.setAttribute('role', 'status');
   range.addEventListener('input', () => { output.value = `${range.value}%`; });
@@ -498,7 +498,10 @@ function mediaUrl(value) {
   return null;
 }
 
+let currentHls = null;
 function stopPlayer(container) {
+  if (currentHls) { currentHls.destroy(); currentHls = null; }
+  container.querySelectorAll('iframe').forEach((frame) => frame.removeAttribute('src'));
   const video = container.querySelector('video');
   if (!video) return;
   video.pause();
@@ -544,7 +547,7 @@ function showPlayer(container, item, url, label, streamError) {
   container.replaceChildren(el('h3', '', label), video, status);
   container.hidden = false;
   if (/\.m3u8($|\?)/.test(url.href) && !video.canPlayType('application/vnd.apple.mpegurl') && window.Hls?.isSupported()) {
-    const hls = new window.Hls();
+    const hls = new window.Hls(); currentHls = hls;
     hls.loadSource(url.href);
     hls.attachMedia(video);
     hls.on(window.Hls.Events.ERROR, (_e, data) => { if (data?.fatal) status.textContent = streamError; });
@@ -603,7 +606,7 @@ function showDetail(title, trigger) {
   meta.append(score(title));
   if (hasMyaCC(title)) meta.append(myaBadge());
   const actions = el('div', 'detail-actions');
-  const isJellyfin = title.source === 'jellyfin';
+  const isJellyfin = title.id.startsWith('jellyfin-');
   const watchLink = externalLink(isJellyfin ? 'Open in Jellyfin ↗' : 'Source page ↗',
     title.watchUrl, 'primary', isJellyfin);
   const canOpenWatchLink = watchLink.tagName === 'A';
@@ -733,7 +736,8 @@ if (telegram) {
   }
 }
 
-search.addEventListener('input', updateView);
+let searchTimer = null;
+search.addEventListener('input', () => { clearTimeout(searchTimer); searchTimer = setTimeout(updateView, 150); });
 types.addEventListener('click', (event) => {
   const tab = event.target.closest('[data-type]');
   if (!tab) return;
