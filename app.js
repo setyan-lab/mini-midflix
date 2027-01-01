@@ -630,6 +630,7 @@ function showDetail(title, trigger) {
     frame.title = `Player for ${title.title}`;
     frame.allow = 'accelerometer; autoplay; encrypted-media; picture-in-picture';
     frame.allowFullscreen = true;
+    frame.setAttribute('sandbox', 'allow-scripts allow-same-origin allow-presentation');
     frame.referrerPolicy = 'strict-origin-when-cross-origin';
     player.replaceChildren(el('h3', '', title.title), frame);
     player.hidden = false;
@@ -762,6 +763,12 @@ reducedMotion.addEventListener('change', ({ matches }) => {
   resetRotation();
 });
 
+function validTitle(t) {
+  return t && typeof t.id === 'string' && typeof t.title === 'string'
+    && ['movie','series','live','platform'].includes(t.type)
+    && Array.isArray(t.genres) && Array.isArray(t.poster) && t.poster.length >= 2
+    && (t.rating == null || Number.isFinite(t.rating));
+}
 async function loadCatalog() {
   const retry = get('retry');
   retry.disabled = true;
@@ -776,11 +783,13 @@ async function loadCatalog() {
     if (!response.ok) throw new Error('Catalog unavailable');
     const data = await response.json();
     if (!Array.isArray(data) || !data.length) throw new Error('Invalid catalog');
-    titles = [...data, ...titles.filter((t) => t.id.startsWith('jellyfin-'))];
-    picks = data.filter((title) => title.featured && title.posterUrl); if (!picks.length) picks = data.filter((title) => title.posterUrl && title.rating >= 8.5).slice(0, 5);
+    const cleanData = data.filter(validTitle);
+    if (!cleanData.length) throw new Error('Invalid catalog');
+    titles = [...cleanData, ...titles.filter((t) => t.id.startsWith('jellyfin-'))];
+    picks = cleanData.filter((title) => title.featured && title.posterUrl); if (!picks.length) picks = cleanData.filter((title) => title.posterUrl && title.rating >= 8.5).slice(0, 5);
     if (!picks.length) picks = data.slice(0, 3);
-    const names = [...new Set(data.flatMap((title) => title.genres ?? []))].sort();
-    genreData = names.map((genre) => ({ genre, count: data.filter((title) => title.genres?.includes(genre)).length }));
+    const names = [...new Set(cleanData.flatMap((title) => title.genres ?? []))].sort();
+    genreData = names.map((genre) => ({ genre, count: cleanData.filter((title) => title.genres?.includes(genre)).length }));
     usingDemo = false;
   } catch {
     controller.abort();
