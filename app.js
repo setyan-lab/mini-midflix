@@ -180,7 +180,7 @@ const runtime = (title) => {
   return title.seasons == null ? null : `${title.seasons} ${title.seasons === 1 ? 'season' : 'seasons'}`;
 };
 const metadata = (title) => [title.year, runtime(title)].filter((value) => value != null).join(' · ');
-const score = (title) => el('span', 'score', title.rating == null ? 'Unrated' : `★ ${title.rating.toFixed(1)}`);
+const score = (title) => el('span', 'score', title.rating == null ? '' : `★ ${title.rating.toFixed(1)}`);
 const myaTracks = (item) => Array.isArray(item.subtitles) ? item.subtitles.filter((track) =>
   track?.lang === 'mya' && typeof track.checkedAt === 'string' && Number.isFinite(Date.parse(track.checkedAt))) : [];
 const hasMyaCC = (item) => myaTracks(item).length > 0;
@@ -256,8 +256,9 @@ function selectGenre(genre) {
   updateView();
 }
 
+const curatedGenres = ['Asia','SEA','Korean','Myanmar','Anime','Classics','Ongoing','International','Drama','Action','Comedy','Crime','Romance','Thriller','Science-Fiction','Mystery','Fantasy','Horror'];
 function renderFilters() {
-  const options = [{ genre: '', count: titles.length }, ...genreData];
+  const options = [{ genre: '', count: titles.length }, ...curatedGenres.map((genre) => genreData.find((g) => g.genre === genre)).filter(Boolean)];
   genres.replaceChildren(...options.map(({ genre, count }) => {
     const chip = button(genre || 'All genres', 'chip', () => selectGenre(genre));
     chip.dataset.genre = genre;
@@ -321,8 +322,8 @@ function discoveryRails() {
 }
 
 function genreRails() {
-  return genreData.flatMap(({ genre }) => {
-    const matches = titles.filter((title) => title.genres.includes(genre));
+  return curatedGenres.flatMap((genre) => {
+    const matches = titles.filter((title) => title.genres.includes(genre) && (title.type === 'movie' || title.type === 'series'));
     if (!matches.length) return [];
     matches.sort((a, b) => (b.rating ?? -1) - (a.rating ?? -1));
     const section = collection(genre, 'BY GENRE', matches.slice(0, 24));
@@ -349,7 +350,8 @@ function clearFilters() {
 function updateView() {
   if (!ready) return;
   const live = selectedType === 'live';
-  get('view-title').textContent = live ? 'Live' : 'Discover';
+  get('view-title').textContent = live ? 'Live' : selectedType === 'library' ? 'My Library' : 'Discover';
+  genres.hidden = selectedType === 'library';
   liveView.hidden = true;
   get('library-panel').hidden = selectedType !== 'library';
   content.hidden = false;
@@ -775,7 +777,7 @@ async function loadCatalog() {
     const data = await response.json();
     if (!Array.isArray(data) || !data.length) throw new Error('Invalid catalog');
     titles = [...data, ...titles.filter((t) => t.id.startsWith('jellyfin-'))];
-    picks = data.filter((title) => title.featured);
+    picks = data.filter((title) => title.featured && title.posterUrl); if (!picks.length) picks = data.filter((title) => title.posterUrl && title.rating >= 8.5).slice(0, 5);
     if (!picks.length) picks = data.slice(0, 3);
     const names = [...new Set(data.flatMap((title) => title.genres ?? []))].sort();
     genreData = names.map((genre) => ({ genre, count: data.filter((title) => title.genres?.includes(genre)).length }));
