@@ -503,5 +503,52 @@
     "downloadUrl": null,
     "featured": false,
     "source": "NASA · free · link-out"
+  },
+  {
+    "id": "good-partner-2",
+    "title": "Good Partner 2",
+    "type": "series",
+    "year": 2026,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Korean Drama",
+      "Legal"
+    ],
+    "synopsis": "Ongoing Korean legal drama — watch on Viu with Burmese subtitles, free episodes with ads.",
+    "poster": [
+      "#2e3a4a",
+      "#a8c8e8"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": "https://www.viu.com/",
+    "downloadUrl": null,
+    "featured": true,
+    "source": "Viu · free with ads / Premium · Burmese subtitles"
+  },
+  {
+    "id": "hometown-amor",
+    "title": "Hometown Amor",
+    "type": "series",
+    "year": 2027,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Korean Drama",
+      "Romance",
+      "Comedy"
+    ],
+    "synopsis": "New Korean rom-com starting 4 Jan 2027 — watch on Viu with Burmese subtitles.",
+    "poster": [
+      "#4a2e3a",
+      "#e8a8c8"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": "https://www.viu.com/",
+    "downloadUrl": null,
+    "featured": false,
+    "source": "Viu · from 4 Jan 2027 · Burmese subtitles"
   }
 ]
