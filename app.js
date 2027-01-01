@@ -165,6 +165,12 @@ function artwork(title, className = '') {
   art.style.setProperty('--ink', title.poster[0]);
   art.style.setProperty('--glow', title.poster[1]);
   art.append(el('span', 'art-land'), el('span', 'art-light'));
+  if (typeof title.posterUrl === 'string' && title.posterUrl.startsWith('https://')) {
+    const img = el('img', 'art-img');
+    img.src = title.posterUrl; img.alt = ''; img.loading = 'lazy';
+    img.addEventListener('error', () => img.remove());
+    art.append(img);
+  }
   return art;
 }
 
