@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#121110">
+  <meta name="description" content="Mini Midflix — open and public-domain films, live channels, My List and Continue Watching. Works in Telegram and the browser.">
+  <title>Mini Midflix — Film &amp; Series</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.13/dist/hls.min.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to catalog</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="wordmark" href="./" aria-label="Mini Midflix home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 18V6l8 7 8-7v12M8 18v-4m8 4v-4"/></svg></span>
+        <span>MINI<span class="brand-accent">MIDFLIX</span></span>
+      </a>
+      <div class="search" role="search">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="m15 15 4 4"/></svg>
+        <input id="search" type="search" placeholder="Search titles…" aria-label="Search titles" autocomplete="off" maxlength="160">
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="shell" aria-busy="true" tabindex="-1">
+    <div class="intro">
+      <div><p class="eyebrow"><span class="status-dot"></span> THE SCREENING ROOM</p><h1 id="view-title">Discover</h1></div>
+      <p id="edition" class="edition">FILM &amp; SERIES <span>/</span> VOL. 04</p>
+    </div>
+    <div id="demo-note" class="demo-note" hidden><span role="status">Catalog could not be loaded</span><button id="retry" class="secondary" type="button">Retry</button></div>
+
+    <section id="hero" class="hero" aria-label="Featured titles"></section>
+    <nav id="filters" class="filters" aria-label="Catalog filters" hidden>
+      <div id="types" class="types" role="group" aria-label="Catalog views">
+        <button type="button" data-type="" aria-pressed="true">Discover</button>
+        <button type="button" data-type="movie" aria-pressed="false">Movies</button>
+        <button type="button" data-type="series" aria-pressed="false">Series</button>
+        <button type="button" data-type="live" aria-pressed="false">Live</button>
+      </div>
+      <div id="genres" class="chips" role="group" aria-label="Genre"></div>
+      <button id="mya-filter" class="chip" type="button" aria-pressed="false" hidden>MYA CC only</button>
+    </nav>
+
+    <div id="content">
+      <div class="skeleton skeleton-hero"></div>
+      <p class="sr-only" role="status">Loading catalog</p>
+      <div class="skeleton skeleton-line"></div>
+      <div class="cards rail" aria-hidden="true"><div class="skeleton skeleton-card"></div><div class="skeleton skeleton-card"></div><div class="skeleton skeleton-card"></div><div class="skeleton skeleton-card"></div></div>
+    </div>
+    <section id="live" class="empty" aria-labelledby="live-title" hidden>
+      <h2 id="live-title">No live channels available</h2>
+      <p>This catalog does not currently offer live streams.</p>
+    </section>
+    <p id="result-status" class="sr-only" role="status"></p>
+    <noscript><p>JavaScript is required to browse the catalog.</p></noscript>
+    <footer><span>MINI MIDFLIX <span class="footer-accent">/</span> 04</span><span>Open / public-domain catalog · Sources credited per title</span></footer>
+  </main>
+
+  <dialog id="detail" aria-labelledby="detail-title">
+    <button id="close-detail" type="button" class="close icon-button" aria-label="Close details" autofocus>×</button>
+    <div id="detail-body"></div>
+  </dialog>
+</body>
+</html>

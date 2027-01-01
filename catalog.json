@@ -1,0 +1,204 @@
+[
+  {
+    "id": "sintel",
+    "title": "Sintel",
+    "type": "movie",
+    "year": 2010,
+    "rating": null,
+    "duration": 15,
+    "genres": [
+      "Animation",
+      "Fantasy",
+      "Adventure"
+    ],
+    "synopsis": "A young traveller crosses harsh lands searching for the dragon she once rescued and lost.",
+    "poster": [
+      "#152e35",
+      "#d69e63"
+    ],
+    "streamUrl": "https://archive.org/download/Sintel/sintel-2048-stereo.mp4",
+    "watchUrl": "https://archive.org/details/Sintel",
+    "downloadUrl": "https://archive.org/download/Sintel/sintel-2048-stereo.mp4",
+    "featured": true,
+    "source": "CC BY 3.0 · © Blender Foundation · via Internet Archive"
+  },
+  {
+    "id": "his-girl-friday",
+    "title": "His Girl Friday",
+    "type": "movie",
+    "year": 1940,
+    "rating": null,
+    "duration": 92,
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "synopsis": "A newspaper editor schemes to keep his star reporter — and ex-wife — from leaving for a quieter life.",
+    "poster": [
+      "#3a2e22",
+      "#e0b36a"
+    ],
+    "streamUrl": "https://archive.org/download/his_girl_friday/his_girl_friday.mp4",
+    "watchUrl": "https://archive.org/details/his_girl_friday",
+    "downloadUrl": "https://archive.org/download/his_girl_friday/his_girl_friday.mp4",
+    "featured": true,
+    "source": "Public domain (US) · via Internet Archive"
+  },
+  {
+    "id": "night-of-the-living-dead",
+    "title": "Night of the Living Dead",
+    "type": "movie",
+    "year": 1968,
+    "rating": null,
+    "duration": 96,
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "synopsis": "Strangers barricaded in a farmhouse fight to survive a night of the returning dead.",
+    "poster": [
+      "#1c1c22",
+      "#9fb4a4"
+    ],
+    "streamUrl": "https://archive.org/download/Night_Of_The_Living_Dead_raw_HD_WS/NightOfTheLivingDeadRawUnrestored.mp4",
+    "watchUrl": "https://archive.org/details/Night_Of_The_Living_Dead_raw_HD_WS",
+    "downloadUrl": "https://archive.org/download/Night_Of_The_Living_Dead_raw_HD_WS/NightOfTheLivingDeadRawUnrestored.mp4",
+    "featured": true,
+    "source": "Public Domain Mark 1.0 · via Internet Archive"
+  },
+  {
+    "id": "dw-english-live",
+    "title": "DW English Live",
+    "type": "live",
+    "year": null,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "News",
+      "Live"
+    ],
+    "synopsis": "Deutsche Welle's 24-hour English news and magazine channel, streamed live.",
+    "poster": [
+      "#12314e",
+      "#6ab0d6"
+    ],
+    "streamUrl": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8",
+    "watchUrl": "https://www.dw.com/en/live-tv/channel-english",
+    "downloadUrl": null,
+    "featured": true,
+    "source": "© Deutsche Welle · free-to-air live stream"
+  },
+  {
+    "id": "tears-of-steel",
+    "title": "Tears of Steel",
+    "type": "movie",
+    "year": 2012,
+    "rating": null,
+    "duration": 12,
+    "genres": [
+      "Sci-Fi",
+      "Action"
+    ],
+    "synopsis": "Scientists in Amsterdam restage a decades-old breakup to stop the robots it unleashed.",
+    "poster": [
+      "#25323e",
+      "#a55c50"
+    ],
+    "streamUrl": "https://archive.org/download/Tears-of-Steel/tears_of_steel_1080p.mp4",
+    "watchUrl": "https://archive.org/details/Tears-of-Steel",
+    "downloadUrl": "https://archive.org/download/Tears-of-Steel/tears_of_steel_1080p.mp4",
+    "featured": false,
+    "source": "CC BY 3.0 · © Blender Foundation · via Internet Archive"
+  },
+  {
+    "id": "big-buck-bunny",
+    "title": "Big Buck Bunny",
+    "type": "movie",
+    "year": 2008,
+    "rating": null,
+    "duration": 10,
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Family"
+    ],
+    "synopsis": "A gentle giant rabbit turns the tables on three bullying forest rodents.",
+    "poster": [
+      "#2e4423",
+      "#e8c96a"
+    ],
+    "streamUrl": "https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4",
+    "watchUrl": "https://archive.org/details/BigBuckBunny_124",
+    "downloadUrl": "https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4",
+    "featured": false,
+    "source": "CC BY 3.0 · © Blender Foundation · via Internet Archive"
+  },
+  {
+    "id": "spring",
+    "title": "Spring",
+    "type": "movie",
+    "year": 2019,
+    "rating": null,
+    "duration": 8,
+    "genres": [
+      "Animation",
+      "Fantasy",
+      "Family"
+    ],
+    "synopsis": "A shepherd girl and her dog face ancient spirits to keep the cycle of seasons turning.",
+    "poster": [
+      "#274435",
+      "#a8d8a8"
+    ],
+    "streamUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Spring_-_Blender_Open_Movie.webm",
+    "watchUrl": "https://commons.wikimedia.org/wiki/File:Spring_-_Blender_Open_Movie.webm",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Spring_-_Blender_Open_Movie.webm",
+    "featured": false,
+    "source": "CC BY 4.0 · © Blender Foundation · via Wikimedia Commons"
+  },
+  {
+    "id": "elephants-dream",
+    "title": "Elephants Dream",
+    "type": "movie",
+    "year": 2006,
+    "rating": null,
+    "duration": 11,
+    "genres": [
+      "Animation",
+      "Sci-Fi"
+    ],
+    "synopsis": "Two travellers explore a vast, strange machine that may not be what its guide claims.",
+    "poster": [
+      "#33261e",
+      "#c98a5a"
+    ],
+    "streamUrl": "https://archive.org/download/ElephantsDream/ed_hd.mp4",
+    "watchUrl": "https://archive.org/details/ElephantsDream",
+    "downloadUrl": "https://archive.org/download/ElephantsDream/ed_hd.mp4",
+    "featured": false,
+    "source": "CC BY · © Blender Foundation · via Internet Archive"
+  },
+  {
+    "id": "detour",
+    "title": "Detour",
+    "type": "movie",
+    "year": 1945,
+    "rating": null,
+    "duration": 68,
+    "genres": [
+      "Film Noir",
+      "Crime",
+      "Drama"
+    ],
+    "synopsis": "A hitchhiking pianist's ride west spirals into blackmail and murder.",
+    "poster": [
+      "#22242c",
+      "#b8b0a0"
+    ],
+    "streamUrl": "https://archive.org/download/Detour/Detour.mp4",
+    "watchUrl": "https://archive.org/details/Detour",
+    "downloadUrl": "https://archive.org/download/Detour/Detour.mp4",
+    "featured": false,
+    "source": "Public domain (US) · via Internet Archive"
+  }
+]
