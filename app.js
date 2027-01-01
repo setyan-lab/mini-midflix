@@ -168,7 +168,7 @@ function artwork(title, className = '') {
   return art;
 }
 
-const typeName = (title) => title.type === 'movie' ? 'Movie' : title.type === 'live' ? 'Live' : 'Series';
+const typeName = (title) => title.type === 'movie' ? 'Movie' : title.type === 'live' ? 'Live' : title.type === 'platform' ? 'Free Platform' : 'Series';
 const runtime = (title) => {
   if (title.type === 'movie') return title.duration == null ? null : `${title.duration} min`;
   return title.seasons == null ? null : `${title.seasons} ${title.seasons === 1 ? 'season' : 'seasons'}`;
@@ -365,7 +365,7 @@ function updateView() {
     const count = `${results.length} ${results.length === 1 ? 'TITLE' : 'TITLES'}`;
     get('result-status').textContent = `${count.toLowerCase()} found`;
     if (results.length) {
-      const label = query ? 'Search results' : selectedGenre || ({ movie: 'Movies', series: 'Series', live: 'Live' }[selectedType] ?? 'MYA CC titles');
+      const label = query ? 'Search results' : selectedGenre || ({ movie: 'Movies', series: 'Series', live: 'Live', platform: 'Free Platforms' }[selectedType] ?? 'MYA CC titles');
       content.replaceChildren(collection(label, count, results, { grid: true }));
     } else {
       const empty = el('section', 'empty');
@@ -614,9 +614,20 @@ function showDetail(title, trigger) {
   const player = el('section', 'detail-section');
   player.hidden = true;
   body.append(player);
+  const embed = mediaUrl(title.embedUrl);
   const url = mediaUrl(title.streamUrl);
-  if (url) showPlayer(player, title, url, title.title, streamError);
+  if (embed) {
+    const frame = el('iframe', 'detail-video');
+    frame.src = embed.href;
+    frame.title = `Player for ${title.title}`;
+    frame.allow = 'accelerometer; autoplay; encrypted-media; picture-in-picture';
+    frame.allowFullscreen = true;
+    frame.referrerPolicy = 'strict-origin-when-cross-origin';
+    player.replaceChildren(el('h3', '', title.title), frame);
+    player.hidden = false;
+  } else if (url) showPlayer(player, title, url, title.title, streamError);
   else if (title.type === 'movie') body.append(el('p', 'detail-note', 'No in-page stream available.'));
+  else if (title.type === 'platform') body.append(el('p', 'detail-note', 'Free on the platform — tap Source page to watch there.'));
   if (title.type === 'series') body.append(renderEpisodes(title, player, streamError));
   body.append(progressEditor(title));
   detailBody.replaceChildren(artwork(title, 'detail-art'), body);

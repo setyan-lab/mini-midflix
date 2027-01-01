@@ -82,11 +82,12 @@
       "#12314e",
       "#6ab0d6"
     ],
-    "streamUrl": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8",
+    "streamUrl": null,
     "watchUrl": "https://www.dw.com/en/live-tv/channel-english",
     "downloadUrl": null,
     "featured": true,
-    "source": "© Deutsche Welle · free-to-air live stream"
+    "source": "© Deutsche Welle · official YouTube live",
+    "embedUrl": "https://www.youtube.com/embed/live_stream?channel=UCknLrEdhRCp1aegoMqRaCZg"
   },
   {
     "id": "tears-of-steel",
@@ -200,5 +201,307 @@
     "downloadUrl": "https://archive.org/download/Detour/Detour.mp4",
     "featured": false,
     "source": "Public domain (US) · via Internet Archive"
+  },
+  {
+    "id": "france24-live",
+    "title": "France 24 Live",
+    "type": "live",
+    "year": null,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "News",
+      "Live"
+    ],
+    "synopsis": "France 24 Live — free live stream via official YouTube channel.",
+    "poster": [
+      "#12314e",
+      "#d66a6a"
+    ],
+    "streamUrl": null,
+    "embedUrl": "https://www.youtube.com/embed/live_stream?channel=UCQfwfsi5VrQ8yKZ-UWmAEFg",
+    "watchUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+    "downloadUrl": null,
+    "featured": false,
+    "source": "© France 24 · official YouTube live"
+  },
+  {
+    "id": "aljazeera-live",
+    "title": "Al Jazeera Live",
+    "type": "live",
+    "year": null,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "News",
+      "Live"
+    ],
+    "synopsis": "Al Jazeera Live — free live stream via official YouTube channel.",
+    "poster": [
+      "#3a2e12",
+      "#e0b36a"
+    ],
+    "streamUrl": null,
+    "embedUrl": "https://www.youtube.com/embed/live_stream?channel=UCNye-wNBqNL5ZzHSJj3l8Bg",
+    "watchUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+    "downloadUrl": null,
+    "featured": false,
+    "source": "© Al Jazeera · official YouTube live"
+  },
+  {
+    "id": "nhk-world-live",
+    "title": "NHK World Live",
+    "type": "live",
+    "year": null,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "News",
+      "Live",
+      "Japan"
+    ],
+    "synopsis": "NHK World Live — free live stream via official YouTube channel.",
+    "poster": [
+      "#2c2c3a",
+      "#a8b8d8"
+    ],
+    "streamUrl": null,
+    "embedUrl": "https://www.youtube.com/embed/live_stream?channel=UCSPEjw8F2nQDtmUKPFNF7_A",
+    "watchUrl": "https://www.youtube.com/channel/UCSPEjw8F2nQDtmUKPFNF7_A",
+    "downloadUrl": null,
+    "featured": false,
+    "source": "© NHK World-Japan · official YouTube live"
+  },
+  {
+    "id": "euronews-live",
+    "title": "Euronews Live",
+    "type": "live",
+    "year": null,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "News",
+      "Live"
+    ],
+    "synopsis": "Euronews Live — free live stream via official YouTube channel.",
+    "poster": [
+      "#123a2e",
+      "#6ad6a8"
+    ],
+    "streamUrl": null,
+    "embedUrl": "https://www.youtube.com/embed/live_stream?channel=UCSrZ3UV4jOidv8ppoVuvW9Q",
+    "watchUrl": "https://www.youtube.com/channel/UCSrZ3UV4jOidv8ppoVuvW9Q",
+    "downloadUrl": null,
+    "featured": false,
+    "source": "© Euronews · official YouTube live"
+  },
+  {
+    "id": "trt-world-live",
+    "title": "TRT World Live",
+    "type": "live",
+    "year": null,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "News",
+      "Live"
+    ],
+    "synopsis": "TRT World Live — free live stream via official YouTube channel.",
+    "poster": [
+      "#3a1212",
+      "#d68a6a"
+    ],
+    "streamUrl": null,
+    "embedUrl": "https://www.youtube.com/embed/live_stream?channel=UC7fWeaHhqgM4Ry-RMpM2YYw",
+    "watchUrl": "https://www.youtube.com/channel/UC7fWeaHhqgM4Ry-RMpM2YYw",
+    "downloadUrl": null,
+    "featured": false,
+    "source": "© TRT World · official YouTube live"
+  },
+  {
+    "id": "plex-free",
+    "title": "Plex Free",
+    "type": "platform",
+    "year": null,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Movies",
+      "Series",
+      "Live"
+    ],
+    "synopsis": "Free movies, shows and live channels with ads. Free account, no card. Watch on Plex.",
+    "poster": [
+      "#2e2a12",
+      "#e8c96a"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": "https://watch.plex.tv/",
+    "downloadUrl": null,
+    "featured": false,
+    "source": "Plex · free with ads · link-out"
+  },
+  {
+    "id": "viu-free",
+    "title": "Viu Free",
+    "type": "platform",
+    "year": null,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Drama",
+      "Burmese Subtitles"
+    ],
+    "synopsis": "Korean, Thai, Chinese and Myanmar drama — free episodes with ads, Burmese subtitles. Watch on Viu.",
+    "poster": [
+      "#3a2e12",
+      "#f0d36a"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": "https://www.viu.com/",
+    "downloadUrl": null,
+    "featured": false,
+    "source": "Viu · free tier with ads · link-out"
+  },
+  {
+    "id": "wetv-free",
+    "title": "WeTV Free",
+    "type": "platform",
+    "year": null,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Drama",
+      "Anime"
+    ],
+    "synopsis": "Chinese, Korean and Thai drama plus anime — many episodes free with ads. Watch on WeTV.",
+    "poster": [
+      "#122e3a",
+      "#6ab0d6"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": "https://wetv.vip/",
+    "downloadUrl": null,
+    "featured": false,
+    "source": "WeTV · free with ads · link-out"
+  },
+  {
+    "id": "iqiyi-free",
+    "title": "iQIYI Free",
+    "type": "platform",
+    "year": null,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Drama",
+      "Anime",
+      "Movies"
+    ],
+    "synopsis": "Drama, anime and movies with a Watch for Free selection. Watch on iQIYI.",
+    "poster": [
+      "#123a1e",
+      "#6ad68a"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": "https://www.iq.com/",
+    "downloadUrl": null,
+    "featured": false,
+    "source": "iQIYI · free selection · link-out"
+  },
+  {
+    "id": "pyone-play",
+    "title": "Pyone Play",
+    "type": "platform",
+    "year": null,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Myanmar",
+      "Drama",
+      "Live"
+    ],
+    "synopsis": "Free Burmese series and movies, live MRTV-4 and Channel 7. Watch on Pyone Play.",
+    "poster": [
+      "#3a1230",
+      "#d66ab0"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": "https://www.youtube.com/@pyoneplayofficial",
+    "downloadUrl": null,
+    "featured": false,
+    "source": "Pyone Play · free · official YouTube"
+  },
+  {
+    "id": "mahar",
+    "title": "Mahar",
+    "type": "platform",
+    "year": null,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Myanmar",
+      "Movies"
+    ],
+    "synopsis": "Full Myanmar movies on Mahar's official YouTube channel. Free on MPT data in the app.",
+    "poster": [
+      "#2e1a12",
+      "#e09a6a"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": "https://www.youtube.com/@maharofficialmovies",
+    "downloadUrl": null,
+    "featured": false,
+    "source": "Mahar · free · official YouTube"
+  },
+  {
+    "id": "muse-asia",
+    "title": "Muse Asia",
+    "type": "platform",
+    "year": null,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Anime"
+    ],
+    "synopsis": "Licensed free anime episodes with English subtitles, Myanmar included per title. Watch on YouTube.",
+    "poster": [
+      "#1e2e4a",
+      "#8ab0e8"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": "https://www.youtube.com/@MuseAsia",
+    "downloadUrl": null,
+    "featured": false,
+    "source": "Muse Asia · free licensed anime · YouTube"
+  },
+  {
+    "id": "nasa-plus",
+    "title": "NASA+",
+    "type": "platform",
+    "year": null,
+    "rating": null,
+    "duration": null,
+    "genres": [
+      "Documentary",
+      "Space"
+    ],
+    "synopsis": "Launches, ISS and space documentaries — free, no ads, no subscription. Watch on NASA+.",
+    "poster": [
+      "#101828",
+      "#7ab0e0"
+    ],
+    "streamUrl": null,
+    "embedUrl": null,
+    "watchUrl": "https://plus.nasa.gov/",
+    "downloadUrl": null,
+    "featured": false,
+    "source": "NASA · free · link-out"
   }
 ]
